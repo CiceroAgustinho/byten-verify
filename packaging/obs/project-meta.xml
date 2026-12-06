@@ -1,0 +1,9 @@
+<project name="home:byten">
+  <title>BYTEN forensic utilities</title>
+  <description>Command line utilities for the triage of digital evidence.</description>
+  <person userid="byten" role="maintainer"/>
+  <repository name="openSUSE_Tumbleweed">
+    <path project="openSUSE:Factory" repository="snapshot"/>
+    <arch>x86_64</arch>
+  </repository>
+</project>

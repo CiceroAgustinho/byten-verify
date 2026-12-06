@@ -1,0 +1,5 @@
+<package name="python-byten-verify" project="home:byten">
+  <title>byten-verify</title>
+  <description>Local forensic triage of digital evidence: cryptographic hash sameness (BYTEN:PC-001) with CASE/UCO 1.5.0 export, timestamp drift (BYTEN:TP-001) and Brazilian boleto and NF-e check digits. Python standard library only.</description>
+  <url>https://byten.com.br</url>
+</package>

@@ -1,0 +1,3338 @@
+{
+  "rule_id": "BYTEN:PC-001",
+  "rule_version": "1.1.0",
+  "count": 420,
+  "generated_by": "backend/scripts/gen_pc001_vectors.py",
+  "vectors": [
+    {
+      "acquisition_hash": "769c9e0034dbc4088b0409174315aaa092dca9c3cfd978658f0c5880455e3255",
+      "presentation_hash": "769c9e0034dbc4088b0409174315aaa092dca9c3cfd978658f0c5880455e3255",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "769c9e0034dbc4088b0409174315aaa092dca9c3cfd978658f0c5880455e3255",
+      "presentation_hash": "0a146b90e88a5e9849642f35d24b093bba8fe727c30e64b91353e804a5653066",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "769C9E0034DBC4088B0409174315AAA092DCA9C3CFD978658F0C5880455E3255",
+      "presentation_hash": "769c9e0034dbc4088b0409174315aaa092dca9c3cfd978658f0c5880455e3255",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "  769c9e0034dbc4088b0409174315aaa092dca9c3cfd978658f0c5880455e3255\n",
+      "presentation_hash": "769c9e0034dbc4088b0409174315aaa092dca9c3cfd978658f0c5880455e3255",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "0x769c9e0034dbc4088b0409174315aaa092dca9c3cfd978658f0c5880455e3255",
+      "presentation_hash": "769c9e0034dbc4088b0409174315aaa092dca9c3cfd978658f0c5880455e3255",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "0X769C9E0034DBC4088B0409174315AAA092DCA9C3CFD978658F0C5880455E3255",
+      "presentation_hash": "769c9e0034dbc4088b0409174315aaa092dca9c3cfd978658f0c5880455e3255",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "11f6ad8ec52a2984abaafd7c3b516503785c2072",
+      "presentation_hash": "769c9e0034dbc4088b0409174315aaa092dca9c3cfd978658f0c5880455e3255",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "9dd4e461268c8034f5c8564e155c67a6",
+      "presentation_hash": "9dd4e461268c8034f5c8564e155c67a6",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "a4abd4448c49562d828115d13a1fccea927f52b4d5459297f8b43e42da89238bc13626e43dcb38ddb082488927ec904fb42057443983e88585179d50551afe62",
+      "presentation_hash": "121b4774a759924a2929c4a412fb6e31b9aaa746466840efcc4a76d69a94149e2364e3983d646feafaa1b511785e5c9e90aedc30da6a6bead5520ecc99c6626a",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "54a2f7f92a5f975d8096af77a126edda7da60c5aa872ef1b871701ae",
+      "presentation_hash": "54a2f7f92a5f975d8096af77a126edda7da60c5aa872ef1b871701ae",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "lixo",
+      "presentation_hash": "lixo",
+      "expect_error": true
+    },
+    {
+      "acquisition_hash": "abc",
+      "presentation_hash": "abc",
+      "expect_error": true
+    },
+    {
+      "acquisition_hash": "",
+      "presentation_hash": "769c9e0034dbc4088b0409174315aaa092dca9c3cfd978658f0c5880455e3255",
+      "expect_error": true
+    },
+    {
+      "acquisition_hash": "769c9e0034dbc4088b0409174315aaa092dca9c3cfd978658f0c5880455e3255",
+      "presentation_hash": "",
+      "expect_error": true
+    },
+    {
+      "acquisition_hash": "   ",
+      "presentation_hash": "   ",
+      "expect_error": true
+    },
+    {
+      "acquisition_hash": "0x",
+      "presentation_hash": "0x",
+      "expect_error": true
+    },
+    {
+      "acquisition_hash": "769c9e0034dbc4088b0409174315aaa0 92dca9c3cfd978658f0c5880455e3255",
+      "presentation_hash": "769c9e0034dbc4088b0409174315aaa092dca9c3cfd978658f0c5880455e3255",
+      "expect_error": true
+    },
+    {
+      "acquisition_hash": "769c9e0034dbc4088b0409174315aaa092dca9c3cfd978658f0c5880455e325g",
+      "presentation_hash": "769c9e0034dbc4088b0409174315aaa092dca9c3cfd978658f0c5880455e3255",
+      "expect_error": true
+    },
+    {
+      "acquisition_hash": "769c9e0034dbc4088b0409174315aaa092dca9c3cfd978658f0c5880455e32550",
+      "presentation_hash": "769c9e0034dbc4088b0409174315aaa092dca9c3cfd978658f0c5880455e32550",
+      "expect_error": true
+    },
+    {
+      "acquisition_hash": "ab_cdab_cdab_cdab_cdab_cdab_cdab_cdab_cdab_cdab_cdab_cdab_cdab_cd",
+      "presentation_hash": "ab_cdab_cdab_cdab_cdab_cdab_cdab_cdab_cdab_cdab_cdab_cdab_cdab_cd",
+      "expect_error": true
+    },
+    {
+      "acquisition_hash": "47db318d6a923d7f3886799fdc74ad20427edc49efabf1f809cf1499e6714264",
+      "presentation_hash": "0x47db318d6a923d7f3886799fdc74ad20427edc49efabf1f809cf1499e6714264",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "94fca92eb27d9a83745bb354781f45a1",
+      "presentation_hash": "2692570b9fa68422230897197b3de43f",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "1c457e041c26588376cb1a4ae0ade284fe8a6fe9f019e892a386adde",
+      "presentation_hash": "0x1c457e041c26588376cb1a4ae0ade284fe8a6fe9f019e892a386adde",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "b62f5a57f304581b4e0929b5fa0c23da43851d8cfc69b66cac45550fb3df8254",
+      "presentation_hash": "103c5b004621a4700af0f1c1346253152cfb2fbb560912617903c9cbab54f9f380d96e92abdadcde1739eb43bbaadaf7",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "32EA6B2FD006E84ED7E350EB9DC4ADC95B21AC03408F106E894509E1A81E90A4B9E56F4BDB3A132E2AEC5AD1CB2B87B5",
+      "presentation_hash": "32ea6b2fd006e84ed7e350eb9dc4adc95b21ac03408f106e894509e1a81e90a4b9e56f4bdb3a132e2aec5ad1cb2b87b5",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "1ba20c52322ef22e1cec38c479defee7c8435f3922b018eeb6540c1e6f41eb8fe6bc30e062d0fac2eb74c6d9305c6cee77cfdd9f3c16ac451c394b7d8f4ddad5",
+      "presentation_hash": "f382382c5bb04bbb3330d0176e6f2f29",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "82cff956f8504b5faa38a80654750aa158cd8aa6",
+      "presentation_hash": "ed183f49e9014cda7492b1679d6aae29168a995ffb27dda3b8b932979dd4760c81cea80ded2589e84b11bfc81ef9e9c1ad7de84a9415b4ed0312c46e9099a276",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "692DA4A1AC980EFFB3F72823AEAE7F43AD6F788F857B7F364053C5A0",
+      "presentation_hash": "5222e055a78e491e65afa7442330a2f57b2545941870138a4ece48be",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "bc5d7b616610db984e0e616ced49d15a",
+      "presentation_hash": "8763b45440d7958a3d84d6c0a4b4a7f0",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "1502133f27462af6b04960dabccf442fc7831960",
+      "presentation_hash": "538fb5206c79c45150e4eb4d5ff20e55cb14dc61",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "f10891aaef3d0f0f22cdfb83c78a0b6f",
+      "presentation_hash": "2ec5dbeb5d33d60c95b08c30beac2992",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "499a46f637d39149568a6afd193ad2690f3c46755d994701dd2f58ce9b75adc3",
+      "presentation_hash": "f82e38b831d203e9d835b15a9dd0ffab49c1010d6e7902439699895185f1861e8563d1f9441caecfeb145fae989fdd3ed84d312d591e0d7666e12d9376fc75f4",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": " 8057C35F904A12602E55295938EB76AD ",
+      "presentation_hash": "8057c35f904a12602e55295938eb76ad",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "710EDB690762E7C0D9D8C9AFF969E543",
+      "presentation_hash": "710edb690762e7c0d9d8c9aff969e543",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "ed10a00d56f85dbf2443462e179eecd38d554a25",
+      "presentation_hash": "97fd64b715eee0c30bab0713ff85f502d2917beb",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "9fe5faada3d5f3eae3565e8a183bbdc77b622779884192756ce3df60",
+      "presentation_hash": "ebf0fed65f69715843f532fc1281406934eeef61f2bfd14063b6261c",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "0FFB56A8E5DE9B245B05D4DB79B5C04FF117816951077361B403059C9F7C928D",
+      "presentation_hash": "a50225ac412c28a4ccb6a221523c86a9290cb30e1c24319f906d2dc50fe55b94",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "470D8FBBE6F9F35F4986C9190645A72753B793A160E9759572240406DD75A73507E6E6441B5A0F2293C448932D8146E5CC4421CD308254A8C9DE54C4F030D1B0",
+      "presentation_hash": "470d8fbbe6f9f35f4986c9190645a72753b793a160e9759572240406dd75a73507e6e6441b5a0f2293c448932d8146e5cc4421cd308254a8c9de54c4f030d1b0",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "3dd2b716c90b0eabf4851d17c76b4ccf0ce8bc58c492e6d82dbc6149e0e66d55182f6877c91193112500f756e795068b",
+      "presentation_hash": "89d7feef71937595c7569fe30e26ec513663fe874b4712535ad3d3629254eb4768de42bddd2c61178c04f0413961e23afd14a6d9a397f56b4d0e35b1ff67e55a",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "3F5CDE53B6C4AB09C78FC346B95FAA7A3D9C1FC1559765B9B1E2EF3C5025191D",
+      "presentation_hash": "59243f8d7f76510150e50668faa4ac724aad07bae7f6367db17a6585da180c63",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "aae73c367e970f95dad1d35bbe5e8c23cb878dc8f09c17c6fef715a7afc6e97288fc120bb959bf058cc6ecf610dfcfde",
+      "presentation_hash": "aae73c367e970f95dad1d35bbe5e8c23cb878dc8f09c17c6fef715a7afc6e97288fc120bb959bf058cc6ecf610dfcfde",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "3068da5c8b22ce9ec2447af651f456aa",
+      "presentation_hash": "2dd07983380d9158ffa1ac3605e654d8",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "535566e92c5853241acc0f6a77cc8424b26414b3a523730700c5d0da4f908441154969ecb1055e944e6e75e2989c38f9bc46b7b2f11bf819e8e8e924d8fb11f5",
+      "presentation_hash": "535566e92c5853241acc0f6a77cc8424b26414b3a523730700c5d0da4f908441154969ecb1055e944e6e75e2989c38f9bc46b7b2f11bf819e8e8e924d8fb11f5",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "6eaf5755a09e5209c82b6844f31237974ff3992c14f2326ec4a27d9f872df79814c75033e2ea67887e678ce735e00962b04bb0e3607b35e7b10e1e0c9b628d47",
+      "presentation_hash": "ed5c64a7282789afa2926791d74f2a60ce2f278de3ae46228f3845015fcc4a2bfcc422e84bc4bcd0065ee4f322cc3570d6e9d52dcfb3a6c0a311fe1250a942e5",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": " 9e6aa65bef7ed16919fa8e262bff84144a958d9844c13d8db6b2e232 ",
+      "presentation_hash": "9e6aa65bef7ed16919fa8e262bff84144a958d9844c13d8db6b2e232",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "2f99ee7069434dec90bd82d38d970b2231cb93540fa6082d71376031c9a4ce807936546a6525a4661e0f4216dd3be3e2573216895fe4ad6caab4e3992bb59bb8",
+      "presentation_hash": "2f99ee7069434dec90bd82d38d970b2231cb93540fa6082d71376031c9a4ce807936546a6525a4661e0f4216dd3be3e2573216895fe4ad6caab4e3992bb59bb8",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "52ade143146c0ceb2fe80f9f7c5532156c4fa4ed57740420b25e81371229c5c735bb38231a9f6dbe6addda063fd7465f",
+      "presentation_hash": "5815040e14f8f8896472a37c5441ecb979c889df8980624dc52cb727e5861a8035a3322bf9bf9ba80521ee1cbbccf103",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "fedb6e3672617db33d0e91ce5fa9e9da64cdbf05",
+      "presentation_hash": "fb8f86a336bea6db604507263a2b8f3f819e9345",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": " 2bdb54120728c9d3e2ba7a5172348fa3 ",
+      "presentation_hash": "c71cb79c84056185facc5ca5e949b5fd",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "ed5ddb374e09c1994f667b60f5ec8c3b",
+      "presentation_hash": "cf8b219079050fca220e4250ee82cb94",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "fb07acb0ab7e4d9f52e57dd3f55d12de",
+      "presentation_hash": "fb07acb0ab7e4d9f52e57dd3f55d12de",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": " c95ad9fdd56097262ea2692de78b80bf9f512ac11481af1a086f2ca7a3065ae124f8e8e4bb864351ff75c3f6d98f5824 ",
+      "presentation_hash": "c95ad9fdd56097262ea2692de78b80bf9f512ac11481af1a086f2ca7a3065ae124f8e8e4bb864351ff75c3f6d98f5824",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "7e9f41024f687b839e65870c35fcaa26",
+      "presentation_hash": "7e9f41024f687b839e65870c35fcaa26",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "b5acb387f4670ab0e6d351cfd880c8c6b7b0a88193265e41b931733c29eedadf",
+      "presentation_hash": "b5acb387f4670ab0e6d351cfd880c8c6b7b0a88193265e41b931733c29eedadf",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": " 5857e94584c2c565c61a8f64ca11237b ",
+      "presentation_hash": "47c7bd6611b714455cc16de76325555e17019a0a51d15d9af5cb64219c189d6ee08bd0b202bf6a962349bd43a2032939ba96448788baa8867d9d07706c1e855c",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "a9a016cdffd97b261deca8d7d49df9c9cb1a5ea0",
+      "presentation_hash": "218a131a0f566d543aeeac4351678bcee0ec81c033a6fd259f5d094e71c95220",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "d0998a751134679b7e36ce8c8b884c36c655ddb23056802cf236da9b8cc4909b2bc800b016ceb2426733bfb7a29dcf89",
+      "presentation_hash": "7fd20b504c1ca642e86006739188a2ae873e7524",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "7d865e2115fa741e30a210afd3d8ac04",
+      "presentation_hash": "0x7d865e2115fa741e30a210afd3d8ac04",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "d4c6cd101d85a5dd6d359775381db4f8fdf6d25d10ffe4209ea8df874dc3dd0e99dedc432bc4ad622e9b226e7b53bcfbba8367435271f4a342e19717b35e0d90",
+      "presentation_hash": "50ffe151709428073e9b08d0d99f09b69fc9c358860a8006df36ec06760b36da6abd1159e534b88b00013c3413bb80ae95303b67ff19036f204281c05837d057",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": " 386922451427c2f926e30edcd60c5d42ec872114de9ba04d6041bfbeebcd52ed ",
+      "presentation_hash": "386922451427c2f926e30edcd60c5d42ec872114de9ba04d6041bfbeebcd52ed",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "f342731b880faf7d921e2809b165ddef21411532",
+      "presentation_hash": "f342731b880faf7d921e2809b165ddef21411532",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": " a9665eee7770c022f4bea22c0c913bc5a29e0b635cf009886a4bcceb ",
+      "presentation_hash": "0ba88cf8ecb52dd5aec7d6ae96a08cdeadbefb968086f18f1b6d87a1",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "d42705a3508abd25fcd2e1c4895c84e5441bbb34",
+      "presentation_hash": "d42705a3508abd25fcd2e1c4895c84e5441bbb34",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "C431DDF4840A319D4A6AB1C8480DC0F274DE789D2CCC105DFC1215AD78E71B7C462652838E25001AB559DC86D56283048210E177C518AA8FEFF331C62D7C8BE4",
+      "presentation_hash": "4e5cfbc2c32edb3c80666eb14e5f8bf4c04c6fdfc8485f5cc076ab269898181a0c4ffbc1b87a82198fc593a80bcdada481705211cc161b8f19dda29fcb3280d4",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "09029a33f03880a2e3ec15848834a3494eef169fd6a0fa9214d147a9",
+      "presentation_hash": "09029a33f03880a2e3ec15848834a3494eef169fd6a0fa9214d147a9",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "1b82a50ce803ff14597c1d0ba171981c01cd77b821e94a689ed6e6efba27b3c3",
+      "presentation_hash": "0x1b82a50ce803ff14597c1d0ba171981c01cd77b821e94a689ed6e6efba27b3c3",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "9BDF865FA7338183BECDC16EA6A1248888AD9300E3A2CD32DBF42E7D621B5991",
+      "presentation_hash": "9bdf865fa7338183becdc16ea6a1248888ad9300e3a2cd32dbf42e7d621b5991",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "777d90bc5ff0cd2ce0ba580deb67e8cf857caf1eb3f9618864704c898c7bbbc3b849eb9fb486c58507ac0698ed1f719290b71744e1c0d3987a3fa12bac9ed83c",
+      "presentation_hash": "777d90bc5ff0cd2ce0ba580deb67e8cf857caf1eb3f9618864704c898c7bbbc3b849eb9fb486c58507ac0698ed1f719290b71744e1c0d3987a3fa12bac9ed83c",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "7e465cc8552036d5ae34cbb2febf13a2882f1366",
+      "presentation_hash": "7e465cc8552036d5ae34cbb2febf13a2882f1366",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "d68d4f98746c2c8c231177ba7baf83ea",
+      "presentation_hash": "cf9ed251216cbebb94bc36f68cc52450",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": " f1e37408071c8d78eec9641dc9024d7307f3b55f6299f5b427f2d34f6e54ec30e85f17408efd41c2bff9f47cc314244bd886c4e7c47ebd838df178e19378314f ",
+      "presentation_hash": "63a8d2994f6b220e2dc36e043b8974d3",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "141e67b43f87095ef77fa3c030ac3911a8d8b183",
+      "presentation_hash": "ec95a16aafc8465feaaef14f85e6b2f5f0c3f117e955ed8f588a1dc4",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "762a119ae8f2d38d1ebf336ecca36e344f860422",
+      "presentation_hash": "762a119ae8f2d38d1ebf336ecca36e344f860422",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "e58da532977a6c791d7d4f81a2cb6e563f91b24ef36cce1aadf5f82774681d00",
+      "presentation_hash": "59aab60fc0407809f60f2e5e02c8587b5f75722363f5a7af36e44ff6",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "c632bb383d17f18de0268da62f5c29e7ad64f7eabf1f978fe95e7e5e656d5ffa",
+      "presentation_hash": "c632bb383d17f18de0268da62f5c29e7ad64f7eabf1f978fe95e7e5e656d5ffa",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "de5838b3bb55c89c84d45605fa682994",
+      "presentation_hash": "de5838b3bb55c89c84d45605fa682994",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "80141BAC15B60368838E3010118453D5",
+      "presentation_hash": "0x80141bac15b60368838e3010118453d5",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "146397d6bf878c039f6b9863599cea75321d05cc037c38a99ac17ca0331ba73bec3f8a82288137e1b629b31b4e3b72bc",
+      "presentation_hash": "600c64b055206e401a73e6946d0f040fcd85677bbacf86111ba1c4ddd01150630f25db5c72df7f42d43c039a66da8669",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "ccc32a88268c1fe543249e891683d3cdcf3ac837b52ea5913fb5c1c2f59a240873faad8f821148bbc205d62fde3121e19b67e68cb3f39994e5eec688fe538f78",
+      "presentation_hash": "ccc32a88268c1fe543249e891683d3cdcf3ac837b52ea5913fb5c1c2f59a240873faad8f821148bbc205d62fde3121e19b67e68cb3f39994e5eec688fe538f78",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "60bc58893e2674780c1c879108cc13a4e8394c282b8efa2483ae2616742740f1",
+      "presentation_hash": "60bc58893e2674780c1c879108cc13a4e8394c282b8efa2483ae2616742740f1",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": " 650ABC8DA62BE862D5028268762C391EC815F0897A7C95DEAF0C4BE4AD5165A5 ",
+      "presentation_hash": "6830ba8caa02def750bb01aaf95f8007f076f1a2729a7d45464a925d2a33c196",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "e0988dc7846b674947cac6e1962e03bea3d9b460",
+      "presentation_hash": "79bbd88ef4da2a2e6ea98685953e30df40f57b7a",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "cd7b0c183e8b746a69869cc8fbf05864865bc70c",
+      "presentation_hash": "c770e50af22ae03170ea3c31d7a6219f",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": " 5a255c1a15c5a8238b681f882efa8a2c2669cf11e028a84a7aeb7dc6 ",
+      "presentation_hash": "5a255c1a15c5a8238b681f882efa8a2c2669cf11e028a84a7aeb7dc6",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "af3064037a296e779f3dd35d4d644f8b",
+      "presentation_hash": "af3064037a296e779f3dd35d4d644f8b",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "dd127ab929108904dbcc35bfb955d1bdda24c7c9da9fb57a43b0343869eb4d5e",
+      "presentation_hash": "0xdd127ab929108904dbcc35bfb955d1bdda24c7c9da9fb57a43b0343869eb4d5e",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": " 276c787e6485c79ca67b472b89c7be88780933d9a10f1eec4a16afa4 ",
+      "presentation_hash": "532d655402cf6fcbb7fa443dddf8780c",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "28440bfdfd74d543949b0218c43786b45630054cbe6da8febcb9c6854cc819faaee7dd4403ac62e9dfbad826502f078d",
+      "presentation_hash": "e73ab3badb2aa93cfddaa3363fc57e24815a54304c34c7b3eaf71a2922b4a7244d6dde851a302962b8a4b5dec7390d62",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "01c1edbaf5b8a84ebaa96ce92fb2c3dbf7026c59d8f249390415b28f2f222071f5700369ea62e98cf61a54ee1943f31f",
+      "presentation_hash": "01c1edbaf5b8a84ebaa96ce92fb2c3dbf7026c59d8f249390415b28f2f222071f5700369ea62e98cf61a54ee1943f31f",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "0C3CE1D43EBF9201017547FA1236FBDBE3C7642811CAB1856B85191846FF8AC6A02C9F59D8E2E11E365A586CE6E0AE8503E3FFF0F3D4E0EF741BB2DF94833C20",
+      "presentation_hash": "0c3ce1d43ebf9201017547fa1236fbdbe3c7642811cab1856b85191846ff8ac6a02c9f59d8e2e11e365a586ce6e0ae8503e3fff0f3d4e0ef741bb2df94833c20",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "0a90b61552498650a9ea45f30d8bf7ba0916f2e7df4ee6ff3443f3a39c8b7b78",
+      "presentation_hash": "0xa73a2f46afbf823c86281919ff8254ca45fbc4f80ef7de74e03e75a479a61a490762678eb98b615ebf1fca9b6644badd",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "8FB9F02E75BC4A8C49EAFC1E5BA0847452E304C5",
+      "presentation_hash": "8fb9f02e75bc4a8c49eafc1e5ba0847452e304c5",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "94917e745a57f4b1c6726a3da40c43d0fb524aa7e709c01f4bdc61bcf9c5d5c28311d58ad5a3c20db95691d66300addf290a8bea80bba7307d780f37004032e5",
+      "presentation_hash": "2ed7863abb52a1648628b07683daca95c99ac90bee78461db20d28b91954450a1b2692bb75ccd6459fcef50688bb6e025b75448cd7a5d54b2b9a34663f33a520",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "76571ca9864a15accfed8621ddb65c270a201eea",
+      "presentation_hash": "7be5c0e9bbfaf043279bc08344ac7d708d6b80ca",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "E8504F3D5D87FCE090774FA43EAFE5C3C687D1605C706192AB3A8743",
+      "presentation_hash": "9b5b5bcf61bb78f3a9ca4a0a4fa71b2175ca895a063a4271e864e3c2",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "915b837253ed5f25e91459ca26cf7fcbd836eece6959b2de1fcf9c65",
+      "presentation_hash": "49470b03b28ec92d028c7bddeb47168b5b9325730a487f4ccb5c6c69",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "A794C2950BC4822223510FE18A2F4BF2A0852327",
+      "presentation_hash": "96c001ed531345c63163c013878a8d2735ef1f1b",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "f015ed8b533c7234450b91f4d9aed286ebef4f54",
+      "presentation_hash": "f015ed8b533c7234450b91f4d9aed286ebef4f54",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "fc8ef9ea03f10b60173a819bb47c30922553c873",
+      "presentation_hash": "e4d342c108c94838a236b7902c34c40b28a45298a2f09f47e498698599b045f0f17ef6ebadcce800c13db6c8fc2b0c29b4107266802de841080419b00548b127",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "dd735618d33e0126d479a66064f25b8ef4d8922eba2237112c049c3389f2dd93",
+      "presentation_hash": "dd735618d33e0126d479a66064f25b8ef4d8922eba2237112c049c3389f2dd93",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "186a0067fd2c5b0a4f64f65d7c36c711",
+      "presentation_hash": "50ab109d0895adc4beee3ae64517da71",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": " 43c4b12968404741ddb522d648b8783fec7c950c6a6df189d865d4e627b0fd0f ",
+      "presentation_hash": "d2d2c5773ce42ed3e6f8404086ccfc6c07f03484bce5809f74419894ce9def4e",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "ab5ca35f7b4eadac5624c1cdcf80ea8843744617",
+      "presentation_hash": "ab5ca35f7b4eadac5624c1cdcf80ea8843744617",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "34c694ec6b0dab3f4594cd4f747df6e1",
+      "presentation_hash": "34c694ec6b0dab3f4594cd4f747df6e1",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "4abb164b41198adeff1c393a591f83420fe93ac97cd28290471d764a65677397f20c4dd4f9005968918aed09e9a04a3fa07ae211a35be2247699715531fa98be",
+      "presentation_hash": "0x4abb164b41198adeff1c393a591f83420fe93ac97cd28290471d764a65677397f20c4dd4f9005968918aed09e9a04a3fa07ae211a35be2247699715531fa98be",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "a12167abd0f5dc316e266af51402185b876172defaf50056588490aad3f8009febede9bf9f81357088cc5da4dd5bcb59187984406464e07f36fc887e3658a637",
+      "presentation_hash": "a12167abd0f5dc316e266af51402185b876172defaf50056588490aad3f8009febede9bf9f81357088cc5da4dd5bcb59187984406464e07f36fc887e3658a637",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "4e8942536741be61e740c51aecaf265f7cf7089a3a2eacb47981f2f7",
+      "presentation_hash": "4e8942536741be61e740c51aecaf265f7cf7089a3a2eacb47981f2f7",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "CE394CA5167BE0FF78C8908315770A458FDA6BDD",
+      "presentation_hash": "1ed8979b08d85f2c8a377cd5478fd6d4",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "b605ca9eff930dc4b285810b0dd32603513fd82d86fec61d77f89c2585303a91078113f66de77f2553439393ba12b252",
+      "presentation_hash": "bf1f680e126983886497fe127c54b8b19ee9d2cdb081d13ed280f2b42e39b11e192a7514899ee1ae00a6e27a76870662bbdb1d1e99a170e4135e5f30233142f6",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "67471bf1c169bf89305c31af94afda97c7e327c0151349a6494a0843",
+      "presentation_hash": "67471bf1c169bf89305c31af94afda97c7e327c0151349a6494a0843",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "6acb1fce81c8fe40f217c29b7b027eda70ce7b5d563a398c5d8cdf268cd58786",
+      "presentation_hash": "592c4f8226e7a6c40d94b343dc5e0c97c276fafe0c0546921ab948fecb153032",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "542958742c61e21654884575c655c50302f5641e831269a361fe1f08aa0c1973",
+      "presentation_hash": "5ba5073f7794a8695f5efcf1de5d0291032d743182d5590c8bad0d83bda40dde",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "956561cfa9efdbf8ee5e91787eec4795",
+      "presentation_hash": "c4c8bceae0dbbc12656ea73eee0b3ebca116f5f6daa0e34200b0bd8c6b60b1fd110eba9720881e7f7f6dbee9e9783cd3aada8fed6471d4ba75b2c858678c6133",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "662d3724b4e50b238bf851f1db3a47ba",
+      "presentation_hash": "662d3724b4e50b238bf851f1db3a47ba",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "cc1502132db9f8897cb524cc73e35b5db1aa8e3f2c6578c863ffe94f3d98ac22c254359a4bd2e5d77d40a1dc11406d7a5d6585fad25cc85c290c9fba6888bdbd",
+      "presentation_hash": "5fff2873b2a2a5e8acd2c30a0d43ef5aa25d491622aa8cfe13728c354edc4a0ed82d3f9603377c4678866f5a87f0e7e0",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "094E1B08EB70B785B98EDF7B3761BD4009E0D1FA18397BDB69D240687F70B1CB864408CF704D61E3E2BA0E324FE445D3",
+      "presentation_hash": "a040882a9fdee87d17d36e834b2f214961e19383c693ceb878d040c4176b18e16a2f697ef3a0cec46f27f748e0ec236f",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "2e31a8228035ecf7269396a33f413543db5cba8c7692d33d4e16f92c",
+      "presentation_hash": "f1fa68b4a101c84af96d3dbab7a6790d00354d50797306dde90679226d026aceb80feeaae4c147843d953022a69b5b68",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "ee7fdce46ba7bd012a053d0e1e7339a8b6aa25ced133b6e6bf08673236b89cc625536790f5120e6c7b483a2eeb28ef09",
+      "presentation_hash": "2502218cad1813eb7f146afd182fb6b6d4c628f861950a3b2287b24b5021ae88b9db3164a7e9326862782ed5e0ac50a2",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "7d52a96545bb5a51256a81e8080a9a264881dfd477f365c3ec119f089e9b7f0d",
+      "presentation_hash": "23643e7074056a955e61a3a55a484961ad29273b7801addf70e4f29ed90a6484",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "22eb60fcc4c2d346e6196bbf5b1749a1d3bf5064701180c4e51de0fc49616db23f57ebf7ba1267aef216d6c257a4e65aab97bec42cce12cf7e5679737a4cdbe5",
+      "presentation_hash": "077b289126b2093faac08349756107b510973b8350c58ec826e0d665a5d7f8f887dc6d12a3c6a908a37a00be1b1c655a919e92606914fed3f5a29c661aee7c93",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "707bae014025c3c91893f4a8f1422b546086172d222c8f31378ee74a90684776",
+      "presentation_hash": "d34a80acea641facc823781f7d05a393fdb7418f48c052e845549869",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": " 8c9a9c46e470e0b1220a87b829bad67914ef9fd950819c97ff1fd76fc4abd2ee ",
+      "presentation_hash": "01c2d77c3c6f74be791e9ad108d459ca9a1ce3a6c7543cb4c6847361b501c9647269f32a2d84c08528673e9da0a06565",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "FE985FB705F0021C33C92101C731958E9DBF8F5DB54B4EB248801A57EE4AA798",
+      "presentation_hash": "e81fc05aee7f2e1fbd3eb02b74947c9544c14f89e69892bd6a268a1efd4928fc",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "8d76b5a2c75ddc7e1537fba6033bb4078e63d71b3efd0a5b446f9b4674b7442a",
+      "presentation_hash": "2f98dd76341d68a04718b70d40c20cc0",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "88894b82ae457f8f1279bc8b58a5f2ab7c9f57fa69586b3c0d47d452ecce0e72ec6ec30fa5b04d9fafac72e785d71494f45d3d10307611412eee8b0a80b41dad",
+      "presentation_hash": "29451cad90c994659303c5c3aacf7e601a5bee2d35fb8a9c2ae332ef624d86b7",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "903e2f573b95e55dbe112b9826df1779c7ff5082782d064b19fc0c40",
+      "presentation_hash": "903e2f573b95e55dbe112b9826df1779c7ff5082782d064b19fc0c40",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "a2ea629ddfb17394d48ce5e1b46360a3992272a8c288ffdc7345e71607076a43",
+      "presentation_hash": "c464b1f1fec779c12b6fea5c96875173231181ec1df30480aff8eb9515ea2c94",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "A09B0B68F3F5F20D82E38C657E42D6D1",
+      "presentation_hash": "6d988a056a75e2ebb2bd357ae414a5f4dd62bd09aaf91ceb116e32e338364ade",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "44DD2D1C35DD5ABC43497CB1BACD66B5134A793035B82600791BBF8C19BBD37AC5AB2CB2E39C8F7C856A9F43171D9431",
+      "presentation_hash": "44dd2d1c35dd5abc43497cb1bacd66b5134a793035b82600791bbf8c19bbd37ac5ab2cb2e39c8f7c856a9f43171d9431",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "33BF33719AD5D171E00F15E28D8D22942779DFE9",
+      "presentation_hash": "33bf33719ad5d171e00f15e28d8d22942779dfe9",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "47127c6bc97a69b9b1e52914cb87df458ba1dea61fc0671357de09ac4f0ef8c4c214f00f45f50f01646229ba46b9038f",
+      "presentation_hash": "47127c6bc97a69b9b1e52914cb87df458ba1dea61fc0671357de09ac4f0ef8c4c214f00f45f50f01646229ba46b9038f",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "d5fb2d54e83abf5c8c7872209f1143d3",
+      "presentation_hash": "2b904f60cd7271535a2b5f6119508f1f",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "FBFDB75BAA4F6ACD24C277DEB3C2AB34809E419D9FA26E8BA04C72B9",
+      "presentation_hash": "39366627733b5a7c1a35057ba04c1558c9e346d046b109414ea3c463",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "61ff1de956e82b148087b8a3fdff5c183944815d66b0c8b59de11d02ab80c4b0",
+      "presentation_hash": "6e4b200a127836dd19dcfc8630c1f7974e889bf2c4b19d7eee6088ab24e6c45f",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "1977cda952e13f3e534525dfb22499bd7c5b3059e926ac209a66270a",
+      "presentation_hash": "78928647422b142a70ca95f30608c61115bdb416",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "4d4516f2165e06c05c028c34c4abfc53107370cfbd749c30c2dc5a32",
+      "presentation_hash": "4d4516f2165e06c05c028c34c4abfc53107370cfbd749c30c2dc5a32",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "df21c793326d81e5c1fb74131eadb0c326615ba26de7ac2d74a064246e1f21fd73bb8508a58376684188d81fdd611dc3",
+      "presentation_hash": "a5d00d7e4d219333cd4d93fa35db35d96279d55eddfb8379e83a2e49eb83e29a6d2b44e75a5dc5b4acba913045cffd917fa8ce05a00fcd8c89d3d33ec95e3c6c",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "f22cacc7c2ab8e594b513649d84ce587023be05c0ab89b05bc459570",
+      "presentation_hash": "50370be1518e2360da58003db80a94a4d56be0b7",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "f79aebd8423d4b5f75fdb01d2c59952a6cb8d491859526cb1eb5a21e",
+      "presentation_hash": "937bf4ed4b0e7d9251de0827020558ad255f66e52dd81e63e5394ef5",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "411be3aed877bec1401f944d8a7785528a4657bc08374f569c1eddb7",
+      "presentation_hash": "e59568159784b71432a7dd0ee4fefc6959423e5b29d7e51f9b2daa8e",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "c829f608612c97d9c36c78e39d28ff8924d856b1",
+      "presentation_hash": "c829f608612c97d9c36c78e39d28ff8924d856b1",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "063aaaf29b65b6569e6d23ed66955217abb7c85f84e024a3ca9daa37f68682c2",
+      "presentation_hash": "860957a8ebb4661673088cd38268eb11c6388c2471ec0161ef82f5cccae823e7f2ff840cc1280e35b4e57c5a0dd17302",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "8ca0a4908b3fb7ce055b36848e2f4362f4bf4af8",
+      "presentation_hash": "0c03af0d0722449ad5713a0c54f43359bae8087045d5fb75cbd8dd93ab5ad07b",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "d8a20f2547c0696f67923ef6b95dd20d39535279f89978833ac256f4",
+      "presentation_hash": "71dec8ed3a69c09116bb2b2d52a18a6cb50148fc",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": " 4f5fa9a549e32f0cf6c04c6e28d3af28a581b88fc9d362e4379e266d59a1de81 ",
+      "presentation_hash": "df291b5d1cc66759c06c95479e9383d35615a501c43bf060b17d2006",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "8af202d674eee08e8bde34e9a3424fa369384eac0241f62eaaa4651bf04b1269",
+      "presentation_hash": "f67ba78364a9df4e5a0fa24fa580ad9ba72ef47166bf6a513597e44581cfa5ac",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "7a1b115f842166d82bed0341762aa168e5e54ea79e1e42fe22b2272d0c4c43f46914b8ea23613660c2a6b8fa04ba912c3af36c12f99ab734d31cd843f8bdfb22",
+      "presentation_hash": "b1ad7b3cd912d7f1d595739c9667f5a0137345265b241b7cdfda8a8f5518031d05a67ef3af296ae6f5723939a3438c666b90ca10f9ae9d59c048d65eb9265901",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "08a168104bd79c59448450bd3b0923df1349082dca3090624896ed9d6e502eb0427b5549ef7cf04bf8791221383760c8",
+      "presentation_hash": "c12ed737fef79841a5b6bb540cfcaacbd0eb0f461abba4082d24ec4d",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "032D60623028A5E223C8851B1BC887D0BCE1ECA76FDC4E2B72328FE0",
+      "presentation_hash": "0x376682cc699120aa565520dd2da198cf4992019cf492ba18978f1ec4",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "892b421908f7131dcf5ad045da66c6e7b9cae443910c68613f29be9d",
+      "presentation_hash": "892b421908f7131dcf5ad045da66c6e7b9cae443910c68613f29be9d",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "1606064844a4e8d455a5b3115038672a03661835472ab79aeb63a36d",
+      "presentation_hash": "0x2f12ded61083c769f35da232ace72eafdb74ecf1dbad9db2a6a0c1c0",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "0651fc626b74105bae950f596ba7228bbfc1142e",
+      "presentation_hash": "0651fc626b74105bae950f596ba7228bbfc1142e",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": " AFCBB7745C55B35786A383C42BDC06ADB1D23181A12C6706C27EB3E3B7974152CBCA90BF117EC1248C439434DFD87BF036A0E9470F1EBD85D6154A1E1E8B5050 ",
+      "presentation_hash": "fedf2af992992c4ca9f2aa0e86740cbdac73ebe866eeabff82c5093568f38381f5d0d9d708bc589d8839f6f00e054412cb4a5fb651fbd921aeb81b0f3d7e00da",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "39bc730cf4325920f60947af3967ef1ded77b996dd845f29e158bbd99c2effd95dd60d4321817d70927cecd28e138410",
+      "presentation_hash": "39bc730cf4325920f60947af3967ef1ded77b996dd845f29e158bbd99c2effd95dd60d4321817d70927cecd28e138410",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "B9CF1E857605C55AF1F72D03CE4980CD8C2C6541AFE5EEAB3ED2787BF28D0A5C38E33830081206FDD960FD1244EEA691",
+      "presentation_hash": "e35698d5cdcadecf0846ebfa2ac89eca94455d81b78d8db1608a6be72b34121e6847d2c8be82813aacdfe3581a9d5482",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "f8c64a3dcb586568d17beb26f29f96d4da2dec466d3f8091ed68b318ae6e7c06ab9ca72c4c1697bbb9514e9f1a4c8538",
+      "presentation_hash": "f8c64a3dcb586568d17beb26f29f96d4da2dec466d3f8091ed68b318ae6e7c06ab9ca72c4c1697bbb9514e9f1a4c8538",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "7cceba3b1af382a95ab7ea0d8c814c270f9e6998195096f117e5b844",
+      "presentation_hash": "6a750113782ca55a5f995e6463440aaa",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "de3885794cf3d3d154219ebdc84d9de146e065d334b1dc30629595f4",
+      "presentation_hash": "e417ab1bd0940dafe733ba3d8dcf20483e3b2d664f6f65c505044be6",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "ce4ff361b15b4fc16f78386f21db7549",
+      "presentation_hash": "ce4ff361b15b4fc16f78386f21db7549",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "421b16f388e5f6f10ff93ed9920bf1ce98849f6af9560f1de61519d127820ac416ae8891f80632a51e0c307c52f0b1c05bdc2ccccf935e246ee456f31ed8e4a6",
+      "presentation_hash": "29c735a529560d98ab682318deb3c3b1dafc62e84a2b476d40b91750ede16f5e473aee52f1ab0ebb1681e0cdced63dfe1d379b4ed36a5f8da3bcb81508795709",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "85112d58d2ff42211e41340de60797689bea2c237d19e0db93e3c48a4448a48f7ae2b9df30b730dba30a6c2fac4b7b163caff4f07545601aa723617e48307b9b",
+      "presentation_hash": "41db3ad6e7a5887fd19c0a52600e47caa26a3e741ebcd27fc12939217d5fffd0581fb2388d0252c85bb726c28771442f8f98482c589893094ad0d463312ed947",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": " bfa9d3114feb7c9ee6be64285016b2dd ",
+      "presentation_hash": "0xb07c0612f5e73b96452f09ba37e828decb253508acb1179ed8fa1851fc456c8aeddd922b2affddb08f65dc14a615d7b4",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "1bb15e99fd725b94eb1d362c16beedf873ac9b85",
+      "presentation_hash": "d6a9f7591f8fcec7e0c69d89d50cc34d10bd4f5a",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "2ab0a2656f77b432569a4f8a5c2f1420b337691d85b2efc88cce39989acba99d737f0a0d0dec3ca53ad24a89a9ef2292",
+      "presentation_hash": "2ab0a2656f77b432569a4f8a5c2f1420b337691d85b2efc88cce39989acba99d737f0a0d0dec3ca53ad24a89a9ef2292",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "c77894c249d661020171f4117bbfee092d06e58efd7328f7dbd8cdf5c1f99b79f7a0f54e1679efbc31f5da7635df4203",
+      "presentation_hash": "c77894c249d661020171f4117bbfee092d06e58efd7328f7dbd8cdf5c1f99b79f7a0f54e1679efbc31f5da7635df4203",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "7309cd00375ec3de13f6e3b31e67e4c4cabc2ab4ce595b972befd1fff9c6130028a59a1849fa80bec4ed8ad3208441d6f6d15d6e622226bebff95694be558d33",
+      "presentation_hash": "dfaec830cf266fe9154bb4e0df0c1f24c4d87963d02313a3e823b3170c7e3f9a1f955576ad9485407c962c385f594dac",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "b4a7cc92cef5088940de907ccc39f5fbbeb318bd",
+      "presentation_hash": "b4a7cc92cef5088940de907ccc39f5fbbeb318bd",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "5393BEF3CA274B36838E5F7338B63FAC027F76AB69C7E5E2260CF2AE89302667",
+      "presentation_hash": "b0ce08c1f82092349d4876797605e6519fce7e1b5d123891b600b86f6fa1bbbc",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "8a878576464987505c17e305af6ce26466b65462c1fe7d0d68537050f5aed015",
+      "presentation_hash": "7259e833ce8b2fb44478f07c229ad33dbedfff1c66506aeac5e46263cc466ea398518efdf1e654257813a12c18fc08659276fec840968dda3a12ab461ac14048",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "ab25ed5b0bda65791f022356f282e35300f316e4d1fb35e6a04e63ac",
+      "presentation_hash": "ab25ed5b0bda65791f022356f282e35300f316e4d1fb35e6a04e63ac",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "7e9b9d2cd0665bd2309fd05ad77075ed492b5585d8c549089d7d52c9b5e743f7bc4c58f440ae077d608ffae5d79928889e23c97b64b411f32c2c74b914fe3350",
+      "presentation_hash": "d958197271fa5bddfecf9cf91bafaa157b473b811f7708176ea319dcaa62cf8f",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "82748eea1d3bb4899409bdc3025cd053c5ecdf9d",
+      "presentation_hash": "4de08c366a1ec7e0b017d55081133a11665cf086",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "c3df2325c6745dbba8d435f9483ac950",
+      "presentation_hash": "c0afaff6d386012f6f52aa76698976e9b97278e4339147345e83dc48fa50ec329c96c29f64d59b1136121cf0558307ed",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "2C15AB4D8F7EB1F5B9B37D90776A025B",
+      "presentation_hash": "c016c76dd3d5365afa39a3fcd7ac8b2c",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "5D71A49E34C61EC3C42811CAB5B876D3",
+      "presentation_hash": "5ccdebedc45870a8f8bf5ae00af126c6",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "2936C07E012A1C25E2E152EBA264D4F27A0A1B98476E9ED1BC49EFD6",
+      "presentation_hash": "175257fc309a9c864b2b143d3ba62e848f32a4a91b6d0610fb9438aa",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "d449e543ef472b6819582f371ae094af82f02ac6f45f151310767fb4823b5e8acc82e8048b2976837d133185a3eb088721c92a036a8b3f25a330c02ec8d0d4a4",
+      "presentation_hash": "d449e543ef472b6819582f371ae094af82f02ac6f45f151310767fb4823b5e8acc82e8048b2976837d133185a3eb088721c92a036a8b3f25a330c02ec8d0d4a4",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "0073c14d31c3b3a255334146330a483e",
+      "presentation_hash": "2718b0ccfd5d67c4ca9807c33e1c0408",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "7047d5b62476f6d0154f7535ac2ad6d0362fc20ed989cdd64f2a01d506bbcd146cc18ae0e4ab68b7199ad36b265b535d209f01fb96c2153cf57a1e55bf44f0d1",
+      "presentation_hash": "7047d5b62476f6d0154f7535ac2ad6d0362fc20ed989cdd64f2a01d506bbcd146cc18ae0e4ab68b7199ad36b265b535d209f01fb96c2153cf57a1e55bf44f0d1",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "2173b5b261c31c2105cec32928fcb5548041051f0b8b2ffe5d77887d3b2485cd76caed3f3f8d0e352d723ea830756d01",
+      "presentation_hash": "22c5301cdb73f14be01c1ff8eaaa277b1348e0cf52d16a30ed97e7b43dacf772985807b8df8bedfc4f95b3bf2c070379",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "09ce02f076bbcfb46bdf674ba7e583427e9f1b65ac7ec8be17627f688693f3dace2fc84e508ee75a1c83d25d697281fa57ae41b9eb77a1ee0549675aec6db19a",
+      "presentation_hash": "5967b0370975d9e8175d043738452432a55d061c5ebc90cce996ff4e",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "18691b2a2b40460fb72bf57c4f1f427e976b6ba22716427a5a383615e4deae7e85be247917e962b3ef1b421ba9712bc3cc9637ccf2c147659735037e311f5cc1",
+      "presentation_hash": "18691b2a2b40460fb72bf57c4f1f427e976b6ba22716427a5a383615e4deae7e85be247917e962b3ef1b421ba9712bc3cc9637ccf2c147659735037e311f5cc1",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "52d5a725229bddfe62830291a0676dc4ab0b2b5e",
+      "presentation_hash": "52d5a725229bddfe62830291a0676dc4ab0b2b5e",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "ebec1cc3172cdd7d7687c7f9dd24616b7d93b63c1be21273e4d730cd00817122fbe2d83feb39ad463c249e5bab222045",
+      "presentation_hash": "ebec1cc3172cdd7d7687c7f9dd24616b7d93b63c1be21273e4d730cd00817122fbe2d83feb39ad463c249e5bab222045",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "DABB84AB5B56FD42F6F06873D8363EF2",
+      "presentation_hash": "7fe18ea1ff61d481ebd0c349d5737013509914b2c9a634a8639f8c63",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "3d92df1007c4a1187986f77098028c292670b6310038106ab57671c353640cd3",
+      "presentation_hash": "e9c17d67569d566e7f29b7c1b31ad8e8653862357fa38fc02d7460e494c3845d",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "3AE34CE9BF8AFF65D954FB1DA6FC65AA",
+      "presentation_hash": "d969e97a840606a5e2bea1e16b9e8434",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "839e25548374567f9da8c9698fbd2fd354d5d81eb7f30dfaf5d68e213bcb5a9f5d4e393aceb030454b6951f4ff2a2d773bfe00364ae6d2e18339597496389295",
+      "presentation_hash": "839e25548374567f9da8c9698fbd2fd354d5d81eb7f30dfaf5d68e213bcb5a9f5d4e393aceb030454b6951f4ff2a2d773bfe00364ae6d2e18339597496389295",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": " 1434bb0e008ac9c6e23c96155a1b21598eaff4c04b44c587b7fac9111570d0a4f8d33d9e80b533fdade1420d28916729 ",
+      "presentation_hash": "1434bb0e008ac9c6e23c96155a1b21598eaff4c04b44c587b7fac9111570d0a4f8d33d9e80b533fdade1420d28916729",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "0503a8155778570bec26ba7465b14df9122bea543013df1f07fc090bd668f07f99a103a12768c7b1a9d31d96216e1ccb1aad62a9bfc5133c312b71641f5c9f86",
+      "presentation_hash": "0503a8155778570bec26ba7465b14df9122bea543013df1f07fc090bd668f07f99a103a12768c7b1a9d31d96216e1ccb1aad62a9bfc5133c312b71641f5c9f86",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "4e347cd82d913766c08494e47fa0b965571f1644bbd8816c64ea9985f0999f48221c91e6c49342d015918685e81f1a82b026a248c319d49177dfbc463b5e23a9",
+      "presentation_hash": "bf71c6dea02e12280ccdab33d1adf09482c7a694755226221faf1f966972b693b4b3cc9e7fd5b3b32de4794969d35684",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "012e13ab2b317fcdae42df1c1f2fa96f1067e731",
+      "presentation_hash": "813b59d4f30604d93143600e597c2c9c906104e2b0528ac0c2125beee4270c83075e42669702f37891fa2f071289f236",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": " 54A69D49864954868E83AE0F0977A32B0FFE1A09 ",
+      "presentation_hash": "481165aebb2eaff1b9f69c89b58ec7163a3636cfbde99c9176fe12a0abcc6906",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "082f674f90113eaff8cc67b5cd5ea8bc",
+      "presentation_hash": "082f674f90113eaff8cc67b5cd5ea8bc",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "53c97f42e2aa3f08291ec6ea957766e900ce2c6e",
+      "presentation_hash": "0x7650034d3c036ec7129ca1f0dd4bd4d9b22dab78",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "a02a2547be31b4192c12a87f55798a8ff0292ad77d9c2399db4166563c961405c99bed6a29dc67535f51d653c4320bad52e4ab2372a2c45a72fe47b810c3613c",
+      "presentation_hash": "a02a2547be31b4192c12a87f55798a8ff0292ad77d9c2399db4166563c961405c99bed6a29dc67535f51d653c4320bad52e4ab2372a2c45a72fe47b810c3613c",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "09df179b1d4e8ca62decd6b851bf59a2",
+      "presentation_hash": "b6e3eae6bb064ba2707085b6a61abb62",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "2aaadede1daa42da375c974148862157c63fdde8c88b1d92166c63a67bfb261a",
+      "presentation_hash": "2aaadede1daa42da375c974148862157c63fdde8c88b1d92166c63a67bfb261a",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "0c7581ecfca0f2dc186a2e82fcb03181931a30d4",
+      "presentation_hash": "300f721f6c767b11d115ed79009b782ce430a55c",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "ab7fe07bcd7d5473d1952b56a1a60072c2d3d168325a8996c5715c647f18dd9bd2d561881d21721541db89f35fee29f1c46d69211bf6131182ba5e485071a232",
+      "presentation_hash": "ab7fe07bcd7d5473d1952b56a1a60072c2d3d168325a8996c5715c647f18dd9bd2d561881d21721541db89f35fee29f1c46d69211bf6131182ba5e485071a232",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "e3243d86c36a72ff07412daaacee95c5",
+      "presentation_hash": "8b68666ac2ad3c4ca163411fc72d45f7b1b50a11984c281b93def564aa483240",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "7905f15da5a3cdce44312dfbd35154a3559021698ef3d7704b4dc436",
+      "presentation_hash": "a9b626b53f82a98118fa7bb2779d1f129e9b522831fcb0117b1864e305639135786ea0ae97c77db89d0d981da6a4c00a8f4c25d55a0b95c114cc9cc1c5406dff",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "8F3C5FF23696EDC6B71B0B8CA194497D6464643C93B1E28959B669D76F881E6469ADAB68C39D29E14B85D786A3D83A858D3199D14020CF0F0A0F8F65C53C95DB",
+      "presentation_hash": "8f3c5ff23696edc6b71b0b8ca194497d6464643c93b1e28959b669d76f881e6469adab68c39d29e14b85d786a3d83a858d3199d14020cf0f0a0f8f65c53c95db",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "bd56c077c4ba32df23ac9ad9d4b4fbf90334d9f2",
+      "presentation_hash": "bd56c077c4ba32df23ac9ad9d4b4fbf90334d9f2",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "79088fe595c235525596265367696d1f",
+      "presentation_hash": "79088fe595c235525596265367696d1f",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "06ee2830398c7c506eef2fd25973027155577818",
+      "presentation_hash": "06ee2830398c7c506eef2fd25973027155577818",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "61DF4AF31BD6AEBE05BAFA525CAAE878E0BE8118855EB0D6146F189F9BC6C157910A69E9F72038511808E939C13188156CBC3E3E7457BCAF546E50A5BF049BAD",
+      "presentation_hash": "61df4af31bd6aebe05bafa525caae878e0be8118855eb0d6146f189f9bc6c157910a69e9f72038511808e939c13188156cbc3e3e7457bcaf546e50a5bf049bad",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "86367660ea1c1232675ebdef14603dc25482d29780ea7a46e003d53e",
+      "presentation_hash": "86367660ea1c1232675ebdef14603dc25482d29780ea7a46e003d53e",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "466a36a052950fcdbeec9fa08fb0c85bf9a10109",
+      "presentation_hash": "466a36a052950fcdbeec9fa08fb0c85bf9a10109",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "84438e1c18119e028d3c77373e50052ec8a819c9b27d04b3cb3cab1ada7fe88f90732b6dc1f471f6bcbaa61c472fd50a",
+      "presentation_hash": "5603e5fbca44f25f98866f2a83a5ff12a5e8a76158ba8e3fad43875a",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "fdb7304c85a930c188ed8657d4e239b9",
+      "presentation_hash": "9280e3fa85768823a5f149cc60814798cdb7c3c8",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "0750961629758e96c928c7d13a9ceffc5016e226e5608f74ee6c999c3aef9257cfc33c8bcfd5c2088fe092d5fbed4ef5",
+      "presentation_hash": "83d4d07465388f85c61bb644b33c8dfcc38e1820043f3a0e4cc7ca638e29c3044b020182062d919cbab1ecdfc6790d20",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "a6124d021db36f6660391a49afa06fc0e547c151823ecaf457e6db19",
+      "presentation_hash": "0c980bf570a3be4a90353bf77388515c52c902cfffea4c36481f2171b9814c76",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "52F6024EE9D0411634C2DEA5EC5ACACF3BD95710A872B5617D2F1B9E5B2EF0F3FC78AE6D59041CF1B357EC84F508932E",
+      "presentation_hash": "95bf2fa24f6a4ca686aaf4a3c6562299bbbca48b39cdc2276fbbd0ce",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": " f0f05e286cc276311a869c94c023746f1d1a9f88 ",
+      "presentation_hash": "f06fc0272d4a1669dc6f29cf49da3fd3",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "5f4a9419aabc1241e3597248a635e001",
+      "presentation_hash": "16f0f3c06550e7ad5cd03b5521d3a6f3",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "ddbe4ae30871b830d205c7f0f863477004242b7095aa2efd23c73326",
+      "presentation_hash": "0cfbfde12d454f387f291fef295738bd11f75627b624fddd16209a5a376ff1fa",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "42531ea367e506ec31c0a4437ad01a1d78032a09230f74150f0136e827c0541d",
+      "presentation_hash": "e32cfba36ad0813aad61ae5bd4b234c6d52a995b",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": " c11e9f730ef4a88ba19f6fb9138710cf3a647c94773a34f9cb8fb06e2c1ecc46 ",
+      "presentation_hash": "d1fcc8530f5ab881e7276da02aab3497940e3ede24e6c6a6cd845399db1d292f",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "5edef4d3574b8e3902cfbcec8e26d553d73c73435cb17686a5ad8056c9867bc2f81b2a0a5f4f896731b9c5c69ad436b88e2b15de7ca7acd46d377f177bcbd13c",
+      "presentation_hash": "0x39c4656984878237ee9a7584f4cc15865aa60e8c7a57fb00a36d9b5e79b53f5b",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "2c2867f0319bfc2f376bc0b1b2acd66a",
+      "presentation_hash": "a98ed59e37d044a5c14f32a10192f4b5",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "0205022b9e22e44c2466ee0da785742393c110a53e889141f50c2c35",
+      "presentation_hash": "8516b27e6b306ba7c1fd79b59fd6a06c3a34dfcb71453f7a1b03e13e4c64ae6b",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": " B6CBF5D2D141D7DB6DF2A75D25BC4629E4739CDDED82B4D1D3AF5AC832F82CC4530172030DFBF611CFC010FC31C61446832CD37670D1926B462BB4C0C3299754 ",
+      "presentation_hash": "b6cbf5d2d141d7db6df2a75d25bc4629e4739cdded82b4d1d3af5ac832f82cc4530172030dfbf611cfc010fc31c61446832cd37670d1926b462bb4c0c3299754",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "7cc1aca2952d8968e5307f6f5a9faeba7c5d64936b38f9b673d93ff2",
+      "presentation_hash": "7cc1aca2952d8968e5307f6f5a9faeba7c5d64936b38f9b673d93ff2",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "7f677aae43ef35789bd054561c2fb28865e6c8a703a5dbc82884c6bc878df96e",
+      "presentation_hash": "7f677aae43ef35789bd054561c2fb28865e6c8a703a5dbc82884c6bc878df96e",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "faa1b1cf8e517981565e3d12fa95d6c9590daab11874a28693266193",
+      "presentation_hash": "faa1b1cf8e517981565e3d12fa95d6c9590daab11874a28693266193",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "AB87727FC2A570D13F022F403C071C8A32002DD3",
+      "presentation_hash": "65c6990e258742c167c56b6578e5d2b0",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "C74AC205A28F446B1F84B0BBC8B84FA6C5501042C9032CBC9DC49410665CEF9B",
+      "presentation_hash": "0x5743d62b1cefb7b07be10ec7b44a1ccc0bf44a651fa8f07b44b0083ffc976000",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "D7D8788BBB651E30F614DC0759057936",
+      "presentation_hash": "d7d8788bbb651e30f614dc0759057936",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "bc9b6470715b38afc79f9afd69aded4b3ef5cf67453a531a5d117adf8657200b",
+      "presentation_hash": "bc9b6470715b38afc79f9afd69aded4b3ef5cf67453a531a5d117adf8657200b",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "214c3c75e44a32297452e896b3864f38dc9dc872fe9ac3e8f7720cc486172e2f86012ac54e37c90e79e23d1cbad60fc4d7779bd71c8a9b4c057b4f211665d93e",
+      "presentation_hash": "214c3c75e44a32297452e896b3864f38dc9dc872fe9ac3e8f7720cc486172e2f86012ac54e37c90e79e23d1cbad60fc4d7779bd71c8a9b4c057b4f211665d93e",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "c70c8a4f543da7e2c60ab4e1b35d2671",
+      "presentation_hash": "c70c8a4f543da7e2c60ab4e1b35d2671",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "5A404909E17BF6F8EB87A1EF3EFB43FD79E94912144E096148BC12F61DF377FD29A24E745679A3286A2F10EBF214F549",
+      "presentation_hash": "01073fc9b0dcf621fe780e6a163b33431f0f73420a675d5f75d5e5f2e53273eb4f8c396271587c1081cb452c874f9d11",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "085cb6283490c47712e93033d90f9252fb924d6af253ed051812ef0e80c50ecdb47b9ddffe1e4092fc6a63018aeedaa1c8c0b78eb52083a6a5dca43d29046b58",
+      "presentation_hash": "085cb6283490c47712e93033d90f9252fb924d6af253ed051812ef0e80c50ecdb47b9ddffe1e4092fc6a63018aeedaa1c8c0b78eb52083a6a5dca43d29046b58",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": " d8be66dfdce0997ca084e65578da5534eb93685f7f03262dff87801136c3fa17690b7e615c44a3f6a1770435b630b5c681d93ea8a8f89e3f76929c13abb22b1e ",
+      "presentation_hash": "fe8e8cc51cff1f3a0382145db42a55bef775e82ed67da3da4edff9e404e8d38db7f88cb52604a10097788d1b13b6cd1f",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "0293eafb118e41e78f31fb64d0e3975d3060edee32b2fb248b1051db",
+      "presentation_hash": "e4dd2352635f32ade814708994402d7f28d61f9481c36733b9b9f46a",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "0723BC95B1E1896E376C36B32B8732BB57547AEAAE870CD46A3B167BA9C067EA4495BF3AA9718E0701B8C77C1EC66F56",
+      "presentation_hash": "7d9176f647759421dd219f9591d995478293a3cc3149f3d916d2de14e2e2d1400b57b0faebccaca5ec7583fa40bf6d350db4c0c2fcbd6a588b18f8785d23bb0a",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "be3f36ca269fb12b3b093ab09c21c1de74a043612b41333a86b8c505193ff8ca",
+      "presentation_hash": "fda2ecbbedfd92ae7a76c917d2f3c50e1484703177d4902dc3ba5622278ba7db",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "5e05716f234f5d42cdb6580790b25e963919336ae62e7fee57b3f7ea0c1db11176f614860e5bcc64f8cac5bbe59daa5bf73a0eb0858de655093a473d05f4c24c",
+      "presentation_hash": "d00ec24ae5c0086410cee3382d90547ceede013306d66cb18af47b25e59bb7ac949af7ef287dfe0fbe41c67c29dd76aeba321e859a9781f5002d4d9160a05031",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "a316935c1e6494acf853edde37caba8f783a9abddb7dc8c8d6c00f65ba19254f4f9399b14a6622f0267d0468d5d6252b",
+      "presentation_hash": "2d9516c2409d9f6bbbfabad7e34d42cfe80191da7f6e8bec2ff2a14d744439162aaddb0d0a04e615eb12c2d86fefa95a",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "79dc7e5398df8385f1c40b0563734642474c731b",
+      "presentation_hash": "79dc7e5398df8385f1c40b0563734642474c731b",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "5008624e59c56780e0b9c5a22aa46811",
+      "presentation_hash": "5008624e59c56780e0b9c5a22aa46811",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "452034e31924c9da45d088e85204418b6ae2c69e142cfabc63c6b44a9ec8445c1e85f0d8e655e8dab77cab06439ad92c",
+      "presentation_hash": "6a89b21fb92e566111674e74390ef9c5b5e0d3aa41001532af3abe9057af81ca8bd3e3d64ea2935520d3a8ffe4ad79a0",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "50E99435C92ADAEC2118227811A183BB7034F35F",
+      "presentation_hash": "c261386c7577081aaeaf0e7a09115829b82c7232abd31836fd46bd9e",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "D69373833E0A3814A7F9F381A42308A1F49F91A6",
+      "presentation_hash": "d69373833e0a3814a7f9f381a42308a1f49f91a6",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "6c944c4733793aab98326baf31ffc095cdf72da11ba5bed485081fc9",
+      "presentation_hash": "6c944c4733793aab98326baf31ffc095cdf72da11ba5bed485081fc9",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "3ae338116524b1cc6642400cede4b92b817bb32855db829447cec24c7fcfaac6cb0d2247322fa37f6ccc6e63f3a3f0ef0c16a5c28b379f4596148f4ca20cd633",
+      "presentation_hash": "0xc9c19bf8382c94d040643519581154320e0e7f7b87220ff314116f12df8252c2",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "CB4FA43B1713A457AFBB28E0F55FC3E6139585A0",
+      "presentation_hash": "595fe9534b350da4e056bba38836a847cdd6602c",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "7fd0faa6a486198c0662aaffe3b1b5dd480ad764732f088520ca67ebe58c114776dbaa57fb9de97eef7273b5fd5e8485",
+      "presentation_hash": "3134364285cb30c937dac66e5cf9a5ee1d431bc9b2e8242d7771570c",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "a294ab52bc59319eaea17d02472445c5e8d2bf262f1337392fe9210b9c2d6551",
+      "presentation_hash": "7446a226afcd603f44ef69382f0b398aa5159db9b31c3a57d15a237570ad3960",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "50092C23FA1296652BE551B9B2961474D2E8A2352299D429622BBCB3FBE0E5D4",
+      "presentation_hash": "50092c23fa1296652be551b9b2961474d2e8a2352299d429622bbcb3fbe0e5d4",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "C222C35865B6B67EA7FB268E5EC64389F0DB2CEC1DFEEE5CE70BFF22093352CC747A59618F1659EE1755AFD74337173058448FCF7640EAD0F5124FE7322DA064",
+      "presentation_hash": "c222c35865b6b67ea7fb268e5ec64389f0db2cec1dfeee5ce70bff22093352cc747a59618f1659ee1755afd74337173058448fcf7640ead0f5124fe7322da064",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "F43DA9CFDC197A45248D5832F577D9AB8B815C5DECEBAA3820C953F8E081EBFEC239A0E9DC4522753BA19C92401A90680A7E243DA5003D5737CDD383C042FBA0",
+      "presentation_hash": "0x4db36815dabf8550ac9a45efddc634a5947e5134c87f8f826fd84972dedd5ef98f030b7d566910d2d442dc7505e631a7f83d452591a88115b1ab9781f384d7f1",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "64238f4d88fba2ad5dae590131a1e0c6",
+      "presentation_hash": "64238f4d88fba2ad5dae590131a1e0c6",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "0bacf7ca151648585a4d1f1ce3d255241417ab83",
+      "presentation_hash": "5a5b57941d7a2490819adfec9512005cab1fcba1",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "e5c7af1b057d54b69396e17eb8f95322fbc19ebbad4474fc428382e270253a47b9c00173649707888e2832f93fd97aa380108dcfa4dfee047657cc1830f3d7ba",
+      "presentation_hash": "4075baaacf31babddbfc7501a7b1206eb63ad713c667169b2c38dce9e9fc761bd75ac452c34571fc4762968085ff7e931d0b2418c78ed62b023ec2ef36bfd1ea",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "FBD9F1C5F903856C312E5DDBC7DEF043F329EE1E88DBDFECC0EE7593941F80DCBF2CDFC9F2D124676DEB0CBF0F03A00D",
+      "presentation_hash": "79756f1cd25cf76122339dbc4be2e814",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": " B82492D8EE53E41FA6BC5FC6713D2C11CA6552179C37618732CFB5E20679A3B5CF8E752EEF369E9129E363D6F7518148 ",
+      "presentation_hash": "b82492d8ee53e41fa6bc5fc6713d2c11ca6552179c37618732cfb5e20679a3b5cf8e752eef369e9129e363d6f7518148",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "e39638252e4ca74f1a6d364592774b0a",
+      "presentation_hash": "e39638252e4ca74f1a6d364592774b0a",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": " 10DECA8EE168C63EC77721CC94C594D6D05B409D877BCA67224F3BEE ",
+      "presentation_hash": "853758110559713a189b95e253a7f56b",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "17a7a8ea41f0c58d3c23d08986538a2ae13000f0551888b8b557407b",
+      "presentation_hash": "190eb6b25ef71881157460f0bb392d0295924c37375118e458acb14d",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "a2cd44218f474ad7348ca756f31cc14c7bbf27f378abd996a2b17d0a",
+      "presentation_hash": "2439c03b059e5650687222f924cf4cb43cc162f967094710510b8ed2687e2207386778f22a0bb230499cd583348d4981",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "ac619b1dd9e3ac079cf9aed0ad14fe79febd0850973540c35ab82b34b18750acc9d901b1cfe14ac8e45469e04878bfaeb7be66840f4bdad3f865dae1e9d8ccf4",
+      "presentation_hash": "a5b85124c1d872b967d0094477fabdbf6bf004e72d944f0756d0946f9b142d75cefc93ea509b28fd738ab6325bed4283e3e333db417cf5ebc5fb0f1e5bfced78",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": " F32B41DBB33F01DBF9D7DF1572C25FA99D4066933442AC328201E737 ",
+      "presentation_hash": "e58d9e77a5f80c95466f38a04a6d3b28bd851fcd2286059f39cfef95",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "38e087df1f7ec9f7749a2b19a4c9945bed3ce9c0",
+      "presentation_hash": "0x53eaedcbcb71e9011250ddf50c569b3477cfec7f",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "F31C95F72A1B96BCED809370097C2014B409124D3F26EB1FFF76E3EA",
+      "presentation_hash": "01a5b3b52d7141b988acf16d9ad4eada305c897e",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": " 27d52c8fad488e6cf44d829dae4296d8ad3d9a51 ",
+      "presentation_hash": "27d52c8fad488e6cf44d829dae4296d8ad3d9a51",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": " bbcc45c620d26ffc756de07a18dc40797d677385 ",
+      "presentation_hash": "bbcc45c620d26ffc756de07a18dc40797d677385",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "dab6bb5078e43857bff730f238ae70c1a7f2b2ec6e303afb7c712661cc0821df",
+      "presentation_hash": "33099f89612febac27e58f9e363296d6c47e3fc81adcb5dc4dc2c225d2b7623c",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "dcef3abddf5b084beb802fdcd99b8be4436f682e",
+      "presentation_hash": "dcef3abddf5b084beb802fdcd99b8be4436f682e",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": " 054d09af554a0af01eb08406fe0e742328976e99 ",
+      "presentation_hash": "054d09af554a0af01eb08406fe0e742328976e99",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "ac2587f3bddfece985de24ffa7d9f5f50995de66092b395741fda4df",
+      "presentation_hash": "0xac2587f3bddfece985de24ffa7d9f5f50995de66092b395741fda4df",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "3E0320A9300793C350C128182BE5EB2D",
+      "presentation_hash": "3e0320a9300793c350c128182be5eb2d",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "b7cba7495c55810aecae8205b2b2d2c7cb1750a99f311f14c2627ad99c7c8b1c69aa39db92dc2f1cb345d2289d241950af9e8d839ad5abd93f705afa7513f11d",
+      "presentation_hash": "bfdd040ef8eac66790a3b492277222cf1290e397e64dd30b16e142e4dce08f983caf844feb5784047fd561a5ce2b74f6c4594cb7b1d15768838c537d8dc83b61",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "3B75C0B28739BDE786BFE9F47D87040C",
+      "presentation_hash": "3b75c0b28739bde786bfe9f47d87040c",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "d0d30e096bfb4f3edad882732b5551e35a10432d75698687dc15d86d5d851e4ed3296146c28ee9353b6aa44ad160673166eacb8f6d212cb7b51f11acaa663a7e",
+      "presentation_hash": "d0d30e096bfb4f3edad882732b5551e35a10432d75698687dc15d86d5d851e4ed3296146c28ee9353b6aa44ad160673166eacb8f6d212cb7b51f11acaa663a7e",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "ddd1af1dfafe868206925db2f632d416",
+      "presentation_hash": "a7de6c4d1aee36f42000a7088837b196",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "bf3a7812dfc550e12b9c7c1961256e1c476bc1b32d6b508ac37bdc7d2c661ad6",
+      "presentation_hash": "0x5492c3c79476b1ed0b4944564bfb8249",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "dc9a4f007a4b84a4ee7335bbc645c57ad204e5b9",
+      "presentation_hash": "4344aae498a3c2846318c7d446c8b7b7b968129a",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "a0aa93a556b77842e0511048605659336beb75bc5a5984d1d3f1c55d2f86b4b3",
+      "presentation_hash": "fc197034946ca9e38030b56093d908ca",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "ae26d7ad36f20b9ddff94c7b343021c62914e6f7833a57cf1ccb746ba50feeee6ddb457f24e78a67011fec3906cfe440",
+      "presentation_hash": "ae26d7ad36f20b9ddff94c7b343021c62914e6f7833a57cf1ccb746ba50feeee6ddb457f24e78a67011fec3906cfe440",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "eaac3761dc3492ed4eda5ff349ec55d9934aa78c3c543c72a9c326c6d1d4f8f598b8b76fda6f89a516f55c3d3f5a9a91",
+      "presentation_hash": "eaac3761dc3492ed4eda5ff349ec55d9934aa78c3c543c72a9c326c6d1d4f8f598b8b76fda6f89a516f55c3d3f5a9a91",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "84e4c441ea909e2e3b87447f288fc93e6321cdab",
+      "presentation_hash": "84e4c441ea909e2e3b87447f288fc93e6321cdab",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "E8D0A1A114E72F17EEC4D6441A9CEDF187E088B2EBED3519A0A9469504D9D510E2DC4C20BD0C97F55B547555D5E88C4B5D049F5D7DAB8DCAEF14697D7F48C831",
+      "presentation_hash": "b742d5b3f52ed6f75be9856b9ac95916",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": " 29fad7c30e93acc15589718779001262568ab91e ",
+      "presentation_hash": "622c892f2f9e583ddecded95f9c06c0ec243fb072d12c67b132a4c19d8bbf30dc5235069054290da0239070e4d3b7d3124b7e7c41a458ac8e17ef454f612ad9b",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": " 9a13eff589e563140cd0fdd412102f018fd8316cd7b2010d1a2ec533f161b135d4cb2678e6a6d43b769e7c1d28d0bffc ",
+      "presentation_hash": "208363b5f23f138eb246ea599146899bdbee9b6923ace70ab801a219a5b228e80541b60a04b4789d400c851f29ab74ab",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "09368c45ef9f93348b9e2f868decef22",
+      "presentation_hash": "511b2f74562a856eea88ae6d325eaf2c",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "36FFD63947F3DD9862716F2C55E2F24C752CA9FDD8A1AEBC56131943",
+      "presentation_hash": "36ffd63947f3dd9862716f2c55e2f24c752ca9fdd8a1aebc56131943",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "6b25ddebfe796f63088539ffe2f0fc28632875fc",
+      "presentation_hash": "1bf235308973df3f761b581cc3befe491ee37c79",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "89d290be0aa7ab5e9c3f1d24ba92eb99",
+      "presentation_hash": "7654449baa1adc4ed444a9f70754e3e885cde98a8aa0dd9122a58fbc1de7f00af7d16ffb933cb0a109ef3dbb01e827e668bae4cc682bb9ff6439b3559cb55967",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "cc9631833926ab5c45bf051429a51314063a85690675c0d5014f042c",
+      "presentation_hash": "cabf3f2bf9311775d88ec09439c7904ecfb6d289aceac2508c171072da067c99",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "94E74B1D0557DD2328788CBFB9940916B4C3819B",
+      "presentation_hash": "0x9574ab20254bbdae86d9761d04e92cb8df27fd2d1b02abf0dc3b1568",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "FE0AF1DF2DE72F264E42244C6F2E008D45893FD455DA877FED52C7ADBF4BC6C22B43C147F70B48B63DC7624549EF7C6C81EF1DFDA88EB012477BB26CD0176CC1",
+      "presentation_hash": "0xfe23f17a9be8c1a73d2843c982a18148",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "aca7f609573d30885dcd604358c3095bf89875f5",
+      "presentation_hash": "aca7f609573d30885dcd604358c3095bf89875f5",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "0441AA015F8DBDE3E85B03B0154ECCE70F6C04AAAE80738C0858B4378A4F1CA0",
+      "presentation_hash": "0441aa015f8dbde3e85b03b0154ecce70f6c04aaae80738c0858b4378a4f1ca0",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": " 8bc32394948f2a7969391cdea5c063bfc6048682c693fb194e99b55d9bea53c39cc50c8e1e91149c9d0801e2be1071c0 ",
+      "presentation_hash": "8bc32394948f2a7969391cdea5c063bfc6048682c693fb194e99b55d9bea53c39cc50c8e1e91149c9d0801e2be1071c0",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "1502b92729093bc8b6971952ed895e10735d334cfa30968ab415091b",
+      "presentation_hash": "0xbd54f95d9ee231ca8835fd92dfff743fef4e9ebb7b4885534c210482",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": " AAFB161DBA190D1B88B6C8FA3180C1CC6789CCB67867B40CAE505FFFA4C4AA04CF60E9E0A3B608A397990EB7DAC11ABD ",
+      "presentation_hash": "aafb161dba190d1b88b6c8fa3180c1cc6789ccb67867b40cae505fffa4c4aa04cf60e9e0a3b608a397990eb7dac11abd",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "3ad5b6c8132d7ceaed0d9a32dc57e17d310634db7f857bc00a1a530972567b2b2df68a411acb72980f1762aa9edcca93",
+      "presentation_hash": "4d49d4f9f14f84bc012348441b1d6614ac0a5573e71793bbc2f6e6d834a5d4c747651ebef7a90af3ba7c7bea49c01fb6",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "9387B020D41E5D1E70FB096995493FF85B9832CFAE6D0F7B2DD771913317942542A2DED8933E560879AF9D84CA0D892B",
+      "presentation_hash": "6324ebc345fe96ae17d648a9d94328ae708c3cb125673056522c99416e187d2e6921362f9f6a136677dfa9d995e22e8804e49e3bab1c31367f562a2f8014dff0",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "a24b90580980847e67bc231ce76a7e1ca2bdef85161662bab295e8e1c64564f5",
+      "presentation_hash": "080d0297470c40a31f11d2b17146c5c79e182fcafbc2c691c30cf9d7119ba1be",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "d6199ff1e8d99d6046e8ab43402ed1787ad193fb29c3c4be1f6868847c5b1a778ae2dbfef0ff0ccb22886b3991f9cdba",
+      "presentation_hash": "d6199ff1e8d99d6046e8ab43402ed1787ad193fb29c3c4be1f6868847c5b1a778ae2dbfef0ff0ccb22886b3991f9cdba",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "a7cb1c0de319245c191409a846f3bb5e",
+      "presentation_hash": "d79e5f6245e3bf6f9eceba85b7d2497a",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": " aa567c66945f123828cb1c7b86b54caa797277bc0e7df5b2137af5a9435f1df9 ",
+      "presentation_hash": "8328250b59c2272cabe59446c683ddadb5636f5a6037ad99632aff0ed98c183503766ad456c4ea4b9d2240bcc7587226c091108393a98a3380eaa88c6601f78b",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "6ba8a11b1ae50a097f7243bd5eb2d58f",
+      "presentation_hash": "6ba8a11b1ae50a097f7243bd5eb2d58f",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "c2466c62cb599067d139a9cf6d02ed9c9741239a",
+      "presentation_hash": "cbe99bb4a4298add23a1e3e63daf51d0515609a77521aed2a78c09892b67dab6512c1abed647e2bc165de913d61558240fd8d27e7e86ad2f3f93b93577132d6c",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "fdc101b8fc954e4c6669fa963c7d4ce7636fa82cce7b34e4c46a018f4008a752",
+      "presentation_hash": "fdc101b8fc954e4c6669fa963c7d4ce7636fa82cce7b34e4c46a018f4008a752",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "ad59acc2fd5cc25b2e48c03509ef92d3553f277df379994988164ae51f3ed726909b6c02d3912863672209fc0590527a012c6f3091b0347f742df6f28fd043ac",
+      "presentation_hash": "ad59acc2fd5cc25b2e48c03509ef92d3553f277df379994988164ae51f3ed726909b6c02d3912863672209fc0590527a012c6f3091b0347f742df6f28fd043ac",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "6928707e2091ba64c614eede3a0891f4",
+      "presentation_hash": "e7efa2f6dc7e3041c599e17acab3bfed",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "58bc0142393182cbd8c8db6703ed1ee34ad29324c508c502450db841edf34dc5",
+      "presentation_hash": "b6918375850f7a8429edf7464e457a81d38cb8f56da253484604ff0aecb1751122934d2a5763443eaeb13f87778474ca",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "f28fef0fc030fd89ecc68975e610ccf5",
+      "presentation_hash": "0xf28fef0fc030fd89ecc68975e610ccf5",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "89db00414cdb2655e9adf301fe78c6d53a21f28456bd6e503e20394a",
+      "presentation_hash": "401915bc7040065899f0d76061a988396e12e043e533ecb82c35ba6a",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "3a689a6869e95811c3adb82b5e3f22bbced6568b",
+      "presentation_hash": "2811b2a6659648dd00609cd60e0c7fac3bbb3408ec9bd2cfe23ac38332adaefe40c8ad8db419d603bd18442e98a49c332893e79b3660067ce2ffc424499107be",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": " A537384DC2E04E6E18FEAA322B4A4A6A811D29FE ",
+      "presentation_hash": "0x879ef03bada78a0a686f14e57421cfb970fe1222",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "27E51343A4CA4B46B5021666470F872E",
+      "presentation_hash": "069eb7a2f858370748f4c7bcd2a7f33b88c250b830d7e7b9e0b88269db891b0a",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "5F7079EB4CD1070B9B4A13A93ECC6CF9",
+      "presentation_hash": "1daeed64b68278ac0cb0ae5df08ef22e",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "c75e8837d512f91cd2585934f19326e19c1b9868",
+      "presentation_hash": "c75e8837d512f91cd2585934f19326e19c1b9868",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "9627da7c86ebfecd13fdd09a290d2661c61aa00d30d289f9671679a2e35f98e0",
+      "presentation_hash": "9627da7c86ebfecd13fdd09a290d2661c61aa00d30d289f9671679a2e35f98e0",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "8EB66379AF930AE94C60C9844E21872AC467300FBBB7089672622CA5B80088DC71EE5EF95F98AA13039D17F215C339A501AEDA5C3052CEF3DE2CD1C10308C04D",
+      "presentation_hash": "8eb66379af930ae94c60c9844e21872ac467300fbbb7089672622ca5b80088dc71ee5ef95f98aa13039d17f215c339a501aeda5c3052cef3de2cd1c10308c04d",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": " 9c01861d2c041825ddff9e3350ef5cb11223fc573dc9aaa1b5b4702cbed48fc02aeac46dd259e29ca3e0b3948053e9d8e1f57a44868d27eddc019e43d6baa938 ",
+      "presentation_hash": "cd1e47b13641535132e6be689092582843da6bfea412fb56869b77e1",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "B76FF9D3D0F190436699DBC727E2242268539725",
+      "presentation_hash": "0x12e869a33098f2c1d1739e923960deb2572af570",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "6b2ca1b7f8c8c042d243560ddf87bbe98c8c18d7c61c62c47a105d4a",
+      "presentation_hash": "5da1b1aa40489c143e84c6bc6229b6b12f98934b841f3984357be58a",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "703b94a6b6f1aa4d407fd690e8b03c33302cb9c264f0120825b0279f",
+      "presentation_hash": "703b94a6b6f1aa4d407fd690e8b03c33302cb9c264f0120825b0279f",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "4de820ba2839adad043e1621a6a9dfa0d9e68709",
+      "presentation_hash": "4de820ba2839adad043e1621a6a9dfa0d9e68709",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "8cac86c471ca32843e6e1d27bbb222aefe4b8720e3e237f9ad521961",
+      "presentation_hash": "f21032a40d9da23a17acb7485cfe785005352ef7f926f809a035a3fa",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "b24be641c8e24dd3986b16b9f41e184eff3a06a09d5e27418eb3fe90959a97ee",
+      "presentation_hash": "b24be641c8e24dd3986b16b9f41e184eff3a06a09d5e27418eb3fe90959a97ee",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "D2FFEF9D0CFB4847A3A2C6E09CC6BCE47B72C5E5458858C2E347889C12D61C77",
+      "presentation_hash": "d2ffef9d0cfb4847a3a2c6e09cc6bce47b72c5e5458858c2e347889c12d61c77",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "fc9be7a93b2b1e58c8fa1766d909f1a4",
+      "presentation_hash": "ecd16d8b73b9184936e1710d0b6700f201d57cb809409b3340bdc6d62a519ba3",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "FAE95481592785920A939DCBEA388B8DBA5EBE94694C14F206FD4C30D1F45957",
+      "presentation_hash": "13b6abc5a6a47a8d44c8c6f393f2e2c8935d2c0f6a8ffef05ba414effb6d7b1d",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "c2da83ea4bcbfb248e47d44fe719ef1d",
+      "presentation_hash": "70d2cae3f8598dbf7ba0b62633d76f2faaf3fc67ac09b326cf9900bd8a8e202da0cc36256b5e1ee950542d2c15dd4184",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "4582a52c7ba98d9b068025ba77d89d800c0afff47a8ac4b4c2e7261825aaba234bb65c811dedbb6dd5856ccd34e2ea94",
+      "presentation_hash": "4582a52c7ba98d9b068025ba77d89d800c0afff47a8ac4b4c2e7261825aaba234bb65c811dedbb6dd5856ccd34e2ea94",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "c9bd6cfa1119e4a614b9545f556cf2bd",
+      "presentation_hash": "c9bd6cfa1119e4a614b9545f556cf2bd",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "48DAAAD6F4FBA3AA4CA901326B926D7A099B2C6D1992B1D34722E550CAAB863B4F543BCE0F4E153174E2DB7DAD50B631A82EDF2B7BD2923A73D55774C1F6EBA1",
+      "presentation_hash": "4da45de8a88217689d070514ac828d319727dba63910f8c539d8f8cce2dfce709c102d961252f2c073393cd1ab5d12e3afad571e547a0316dee13aba576d3a22",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "35B757D73F95B406B6EDDDA42BF2AFC360A99CB1",
+      "presentation_hash": "08d67b2fe87529f3aaef711c41e6c1860f7a8475",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "3854d7aacd72d2cc1a07f13d9025c5418a60a2a2",
+      "presentation_hash": "878f24d7fc63fb0f831ef511fcb2074e286542ce",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": " e15cefc5f5130451cd23a1771d70bf477eb0ce594b9401ba2572ec345faea619c472f3b3e4eba80a068e61664bb054f1 ",
+      "presentation_hash": "47f1c8ac7d6b6d55d069760d9cbca31a",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "2C96DD708C2237932BC1B7A436064DE341AF801133BE460B056D2B04",
+      "presentation_hash": "8319a2c246fc283af073092ace8bd00a98c4275bf01bd58bc7d86226",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "B3F6EDAF33501655FA29CFEF1793CC06",
+      "presentation_hash": "bfa040bb2d821e91fa49fa45728526ce",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "91b8e8b2074acd0af6661f80c147812f755681f0",
+      "presentation_hash": "61edf5daaeb2a8fc646dbcf5d89c4cfcdd011cf240504ff2786ce9db0e5b15e71033c577e26cd6d4ed33de8b39418f0474a2179c5a9345ed2d26dca30dc7b43e",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "db999583757e9afe6e42c91ecf65a2de79065b69",
+      "presentation_hash": "db999583757e9afe6e42c91ecf65a2de79065b69",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "a956e2923be6e42a42eca9e85370b865e030fd0c0edb4b3c5ae11137bdaabf1d5ba06732a4d4280d515b1554bc3c95807ba2b07af6e77e7d91d29e1ca3342b86",
+      "presentation_hash": "a956e2923be6e42a42eca9e85370b865e030fd0c0edb4b3c5ae11137bdaabf1d5ba06732a4d4280d515b1554bc3c95807ba2b07af6e77e7d91d29e1ca3342b86",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "3a2115b59393fd28d7cbeb2dbba771f3b75129e77d0643817532bd0a2bb0322f",
+      "presentation_hash": "b0afbe42df360f73a570f1cb43c4510b",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "e601cb451faacc37c1a43d0c153c7e5666d804f6",
+      "presentation_hash": "1da44424780aacfac0cfac8a405d025cf81db2d31dbf471a6b97f9ee9df3957c06a8ab6125202a50b911cd3cdb30a54d",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "720a0a446e67aaee62087ad667979e1d88567619",
+      "presentation_hash": "720a0a446e67aaee62087ad667979e1d88567619",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": " fd5559a0c0cbd71fc7505403c1e064a62cfee5ed59e3285fb7452688 ",
+      "presentation_hash": "55582d71baf487cf74b2b23490edc83d264629c6b4845f559225e98a",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "efb27083dc994db23d03b9dad83cef0ea7cc87fd8ea5510d84550e3f9f58ecf98015f9b0ecc2983b5ead3812e9ceff9a",
+      "presentation_hash": "6cb61ec6c70eaa4337cc518e84b1900dfaa8b6c06250ada310359127",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "46004BFF2A129FC6C439387E1EE29BDD805EDDBB35A0B878F037E71AFDAA4820",
+      "presentation_hash": "46004bff2a129fc6c439387e1ee29bdd805eddbb35a0b878f037e71afdaa4820",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "e77d4b24fb626cf64889c4c93c70a408",
+      "presentation_hash": "e77d4b24fb626cf64889c4c93c70a408",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "6dd69922b8514cd6604f7f2097e461be5f6511d0",
+      "presentation_hash": "73369ece2b75b795e6d234261aaabe945172bc21f656f51af657b03f",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "cc639621112953484b2581a90fcfcb9e084dd2bf",
+      "presentation_hash": "d1abad6a7ceabdb7e78db327c74ea186975e71af",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "63d0abcd11acb2ab3bb1bd909f34181a",
+      "presentation_hash": "a58d2c8c2fd77355aa1f3a5d256e0007",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "5A849865AECEDFE7B064B2BD4883D21A",
+      "presentation_hash": "5b831c6aa67118ce7335e74d01243218144b8748f12ab8589876de53",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "3b3d52d1063e21cd15c3df5419449785",
+      "presentation_hash": "3b3d52d1063e21cd15c3df5419449785",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "4f05f52ec906a46e312177fac94ea40313404724",
+      "presentation_hash": "269f9475e7ab0217b86d1daec6bf5ceddb9b89017f9fad498e8af7010aaa351b289cdf2d8d60c2a861f66bef4409a7a4",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "f2c42e8591632253c0cefe6dbfe3fb12",
+      "presentation_hash": "0c505c2ecd57ec8c491acc4d53a4babb1ef81a6d4f4a20b1b603bd7e5f51d90aa7867f95d1ea21b281c77b6ba9c83bdb",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "6157D3C1BBA271FA94072EE9600E5F52EB507D111937FFEC382134297AAF2D0F946E43E421170F4B1390889321A0ED52721DF7522557503D4CE96C8AA171C455",
+      "presentation_hash": "6e534031ee0f48dccc8131f8cac98bc801727d1d7e58f894119ed4dbebf4cdaa95e417efed6c67c42c324a6541612c86fcc97ad417bef137895bbd72b4164886",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "aaea11ebcce5da6b4b060ee8fa0d2dfc7bb6fe69",
+      "presentation_hash": "bfe493eaffff14137d6844613e80868ddeb563a7",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "2830a275593e58178ad247048a403f94ef75d8aa388975e56aa70bfcb1e21ba4cc78319066a3ccbdce880ce8e231f37bc71f34235df87b80a0923c7b5d37f16b",
+      "presentation_hash": "2830a275593e58178ad247048a403f94ef75d8aa388975e56aa70bfcb1e21ba4cc78319066a3ccbdce880ce8e231f37bc71f34235df87b80a0923c7b5d37f16b",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "86325dc8b21099a82f2c203319271cc2a1850af0dd1a86a6d91ba0bc966c57b26954e1da25c4b65258a25c17c47ec1a5",
+      "presentation_hash": "0x86362bfa1d18d94cc08ab2bac40bfa9219afb3e914f43461c4617bd69bbf800e674f993b96a04d463121b1e409fa8766",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "ad05f12089d5eb04d6419c41c2921c97842ea5f1280581bbced254dd",
+      "presentation_hash": "990e5f29e11595e315ba691882df834978a977dc062985f9e6ba3dbbee876b6d0c613c633f71e5b0060e32749319b5898d07bda0f24ba04253403e3f29e66e81",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "4D6F4A194CEF815D59692F9587699BD716C8E515A405F0B7F60ACDBE",
+      "presentation_hash": "b11425c82f38589875d582df8adc23d5017c227e905d2e004d28b261",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "A5EF166262E89C5565401ABC76756C4A",
+      "presentation_hash": "3e412972c24c38526d577adf420735fe",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": " 2929fbafbb4f59220d4126ef0959358fed319517e87097a2d72beeb65307dff44388a47c70b052ce2fef4d36d6006ce9 ",
+      "presentation_hash": "13fa82e81a58bf64e63162a208ba9a66bfc88a46439cf15157d544a358c8c72c7ac9b97d563c375c48543d4d21fc4baa",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "2329c8e56ee29ef607b00ae5b82b42c9051740afdb96c1e736d45e23ac1459c4eca58ba0948dcdff3602622b9fc8f38cf9846f54131aef4cae68f5c77d115360",
+      "presentation_hash": "64cac0ad720ac460df4bc042e0692217c5b7729f8eaceaef9f66796f9b9af5abd78c771ae8f2aa06b52f514553d7018add76eda66cbcfaf19b30b804a55c3d71",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "84F0D8B7422FFE029C070532FBB6352C363551ABC02FD51B190592E4D57283DDC0BEDF1F813789B7EC1E0971F0AA8493",
+      "presentation_hash": "84f0d8b7422ffe029c070532fbb6352c363551abc02fd51b190592e4d57283ddc0bedf1f813789b7ec1e0971f0aa8493",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "0a3192004d5e82be906255f741671460b68cf2cd9af94eb72a8728ecdf5012e59a5c37aa98ac1bb932017a9218aaee399d094d59171b1ef73af2f172d857048f",
+      "presentation_hash": "0a3192004d5e82be906255f741671460b68cf2cd9af94eb72a8728ecdf5012e59a5c37aa98ac1bb932017a9218aaee399d094d59171b1ef73af2f172d857048f",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": " 6935c0986ecc7b050d3fc2cd70981283c2fdc441d36ec34bafb0e9052bbafcd1cb410fa3bc0b4b712f0af82746d8d170 ",
+      "presentation_hash": "0xbe224a4e74d4fb641e49a0a7c47eb4ac5e8c5707cfa0f23cb72c37ac9af744097499e91ef3e3cae28598fbb509925725",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "721a19c024163295da5b2c5bb578960e5adeba887afe1001ca1d9972",
+      "presentation_hash": "0x721a19c024163295da5b2c5bb578960e5adeba887afe1001ca1d9972",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "DE175A4D34F4F1634A8A58BB617B7CDA80BFD021989085527C2A8CD8D124C813099785DB00EECF1864DFB88C5E317BFA",
+      "presentation_hash": "a659eeb8aefef859f6be0c9160a63e73ec80e499a19ceafd2eb8472e70b59d85fbac558ffb2a79af5664b0bf55a2caa2",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "56facc9daf4ade4cf69dda810ce0b63e",
+      "presentation_hash": "4c7778da095778d919e63093f8565794",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "60e31c51800a12f57b426e031e36df65f482ce2b7acee3e3124fa5650be94a1122675725d22f3c1fc6db2815199eefd3",
+      "presentation_hash": "49a1bfd4ec08cb9ffe1776b7fbcccace61d80bce0f2b63873d0ce767111ffbab3759a739275009781ebf6e73ef5e18d0",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "5f6c2865484a3366db597d7ea672635f6e2945230264b9194e6eaf5c5252a84cf3d0a7d96f8a43d87d76992dd3e188fd",
+      "presentation_hash": "5f6c2865484a3366db597d7ea672635f6e2945230264b9194e6eaf5c5252a84cf3d0a7d96f8a43d87d76992dd3e188fd",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "657bdab1d9906a3d5bd6e6adb7f0071bd69a88746e85b8b6d31aa44c",
+      "presentation_hash": "01f3c21c70df05ab8d970489c017384efe5dcee58b4755d822feedf019d2061f",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "5b4e07c9c0250180816bf4354c5f6101f3751b5db4cfe6bebba6932c5cdd82ac",
+      "presentation_hash": "5b4e07c9c0250180816bf4354c5f6101f3751b5db4cfe6bebba6932c5cdd82ac",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": " afd20282849a9333648ff64b1e545aa8c4b71dd32eea08634ed42ff98e90c6fd ",
+      "presentation_hash": "afd20282849a9333648ff64b1e545aa8c4b71dd32eea08634ed42ff98e90c6fd",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "aaba95ad2789048ae16569c615f05b716c953295242c953d70aeaba0",
+      "presentation_hash": "aaba95ad2789048ae16569c615f05b716c953295242c953d70aeaba0",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "4ca8369fb6eb219aecb2091dc1354b30",
+      "presentation_hash": "8f390b977e47b3d620c7aa0b6e236702",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "2AA18637664060A0030097A3D7ED56B1",
+      "presentation_hash": "2aa18637664060a0030097a3d7ed56b1",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "03a156378ffa6842f4b3d6e6704e68ef8a029fdf7d8d86d0ab222b8dc6c9132a",
+      "presentation_hash": "03a156378ffa6842f4b3d6e6704e68ef8a029fdf7d8d86d0ab222b8dc6c9132a",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "223b034c11cd6a47cf72a732969427ed8e8143b0",
+      "presentation_hash": "db9680d29cc7b353ad92abbae2b076ee3b32d8be",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "550cb4b226362a583210ff30b36cc52732ee5940",
+      "presentation_hash": "0xac7b97dea981a176f00745b0736ecca92b38d27b",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "68325AF44B126ABC0FEBBDEAE2B47DC5",
+      "presentation_hash": "0x8afa285b5d0978cb3916fe58ab04cc57",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "b0ee5ea7f343715fd8c61a9eba2385c7e71a515437c5f37a3dc7996ce4608e9f3302f632550a13f67d6f0e0c05d3831e54023090a812484dea87c1bbb0048d6d",
+      "presentation_hash": "b0ee5ea7f343715fd8c61a9eba2385c7e71a515437c5f37a3dc7996ce4608e9f3302f632550a13f67d6f0e0c05d3831e54023090a812484dea87c1bbb0048d6d",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "392d6db355aad344262ae2a00b6198bc94f8dc5a84b6c13a741927084352c3d41e4c0ed9024ba95c4e6a82a6416153bb",
+      "presentation_hash": "392d6db355aad344262ae2a00b6198bc94f8dc5a84b6c13a741927084352c3d41e4c0ed9024ba95c4e6a82a6416153bb",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "2FA27EC95B2DEB59061F480EB115CAFFA76CE75A",
+      "presentation_hash": "2fa27ec95b2deb59061f480eb115caffa76ce75a",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "27CF68E40EC19C818C562E8A7DC4128A5326C4DDD4CFC471DBB9D26D43CFB8B6",
+      "presentation_hash": "a2591a80f684b8c2c39cf07d31102c18",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "b8998fd0cb6ca0b7c80eec2a4b0d5690",
+      "presentation_hash": "b8998fd0cb6ca0b7c80eec2a4b0d5690",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "8736f44b203fea9880cde73991698f8824a125cb",
+      "presentation_hash": "8736f44b203fea9880cde73991698f8824a125cb",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "38f5694830aaa60707ddb98e219c666affe003101f44b18a8300bab29e83ea95",
+      "presentation_hash": "38f5694830aaa60707ddb98e219c666affe003101f44b18a8300bab29e83ea95",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "3994f7887824e0acb21e225261114528757efb63",
+      "presentation_hash": "0x5a1e2f2fa7138b549191c7adfea5bc1c3247923b",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "b03f3cf094b7e82451b1abea814e8b92fb8b1a40230b3e5be366cb13bf8ea1e27b5b852b89d9f14188a6ab64d63d28f3",
+      "presentation_hash": "0xe73b7946a62f58278710d658888fb53d1d374a83008a3ad5731871a569d85ac4ff479ee2eafe0dffb1534b414756d2b5",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "67e5697f035c5662f96d5d172e41926aa0af51d72c5a35bdc3cdab315b0dac60c0a5a3950c17868220469b359b864021",
+      "presentation_hash": "9663733bb0cd6a3901ae84830d2a1c9d755e7762be15159f4229607740355a53c4f61e91e6ecf1f0459760d325a8e200",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "56179e48920532ca07df32193e2aff9233c128aa",
+      "presentation_hash": "56179e48920532ca07df32193e2aff9233c128aa",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "d3462a49dec9540c01de7764c9abc1ca",
+      "presentation_hash": "d3462a49dec9540c01de7764c9abc1ca",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "46E1DF328AD700BFFD2D50C60FC93998347D222D316DBA4EB8BB331E",
+      "presentation_hash": "f1827cb28b52cb8a675bb63080fef5e5b0d29a4b5cbd9e54664948ef",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "43721668b36d1bd83034de88602bb15f3d6ea87175a9a06059bae5d7",
+      "presentation_hash": "43721668b36d1bd83034de88602bb15f3d6ea87175a9a06059bae5d7",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "e64ad7759535fb4d90a122651602443728e0ffc1",
+      "presentation_hash": "e64ad7759535fb4d90a122651602443728e0ffc1",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "E0EA7BAA0516AC6652C66269A3301D0A9530B4F5",
+      "presentation_hash": "e0ea7baa0516ac6652c66269a3301d0a9530b4f5",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "8b8d9162ef377c7fe671a535e23a0ae987ce8d73",
+      "presentation_hash": "8b8d9162ef377c7fe671a535e23a0ae987ce8d73",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "6004a76632e6b3b8ad8f4b50c9d7d9ca059144ec",
+      "presentation_hash": "f82fb10db5dfefe9dfbd44bbda7fe8426c63e3a1",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "d2b929db6a76f58f07ae2ccbf2ae85712a8eaace9a3755b2d9acd45f9b106c0875937326c6187be3b9e0ec65a0ae9ce307dc03b98b9a8fc7f6e9308522216dc4",
+      "presentation_hash": "d2b929db6a76f58f07ae2ccbf2ae85712a8eaace9a3755b2d9acd45f9b106c0875937326c6187be3b9e0ec65a0ae9ce307dc03b98b9a8fc7f6e9308522216dc4",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "176c145e053e3bb1c3876653fba9779d7318b7f243311c1b9ed532e2627feffe22f6fee9e837b80c8ba984d40bf5e7a8",
+      "presentation_hash": "176c145e053e3bb1c3876653fba9779d7318b7f243311c1b9ed532e2627feffe22f6fee9e837b80c8ba984d40bf5e7a8",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "a4fb6f11d88392fccdb717969148f503",
+      "presentation_hash": "17eca793d84c0f88aaa305b523aed05c3851334dc2c235501d262fc98be2f7a548258f779b563ee598c45a20e304400494ff75d8aac1f0ac0bd213f8b1d041c1",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "927e5d1507049140df55166b43b9cb289bfa3d6b2c41e4ba89a84c7b",
+      "presentation_hash": "927e5d1507049140df55166b43b9cb289bfa3d6b2c41e4ba89a84c7b",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "98356BF9663E468FD83E2E41172B125CCDEBA1FD",
+      "presentation_hash": "cf550cbb3aabab081cddea600a2ad080a2c7083f11950bd43f4df57a9a770bf852b329e04fe28dfaabc57da919ded3d4",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "aa935475e8d1332faa74e610cf8a4947",
+      "presentation_hash": "aa935475e8d1332faa74e610cf8a4947",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "58A73C465B3855A71FD1D1CB50A6360BF40C550470D0227AA804DDCB121A75B5610DA351D49AB5277058743BF1ECADDE9728A3E77BB4ECBF5DD56BC665AE6A72",
+      "presentation_hash": "1d7de994c981b3ce89edd45ffe954ef40bf31176",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "c27dbf09695437b9162d17f070b501419c68526de6bcfdc857418d268eb378d9",
+      "presentation_hash": "c27dbf09695437b9162d17f070b501419c68526de6bcfdc857418d268eb378d9",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "a2b9b84e5598d174f20fab39138ed5befa5314b8b4bef2ab1d833c949f6360272a0025630b5139cbb131aa3fac980017",
+      "presentation_hash": "69944773e5ce45ec2da3493cbd410f90062c8cc426c479cc5f6d7666",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": " a18247dea06f23766102b6fc087496541babe3219026aa9c5e1c98f3b960cdf332f29450a31b6e22fd44505e3a894b76 ",
+      "presentation_hash": "a18247dea06f23766102b6fc087496541babe3219026aa9c5e1c98f3b960cdf332f29450a31b6e22fd44505e3a894b76",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "62bfa3ebe5b873216f674aa8002f722f990f6a30ba928dfb212675329d15bed1",
+      "presentation_hash": "62bfa3ebe5b873216f674aa8002f722f990f6a30ba928dfb212675329d15bed1",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "9021467bba19e1d48711a5e7504fce1cc9d2178d1281d7949d8a35ca5f2b5837775c94e0b00b813e9e66a5fee98fc865fd592dff4ea5a31ae5f36cf46dc79723",
+      "presentation_hash": "1c8f533f9358e61797f9424a8f150c6dcc69065cb8c34d7dda56d0eb990d2c48b7b0b8c9ad7a48e69cc5151edcb47f06b4f0800a5d49319f2b57f570840f9cb6",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "9d655bf8b9ef0668ab3d6a5550ad4a2dce762565ffb67f7031ae571de7c4c022aee6c6b423c434399c2d723c05b280e6",
+      "presentation_hash": "9d655bf8b9ef0668ab3d6a5550ad4a2dce762565ffb67f7031ae571de7c4c022aee6c6b423c434399c2d723c05b280e6",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "c1fc27e5e43c82e898aec6557e542cf10675430a",
+      "presentation_hash": "bb9dd94f44a30fcc4f6197bd0827793973d5bfe63568f0c09f3b3a919b0f8c08",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "6c5b2ce4ea2a0a6efb2aa60d437be74b5676cb2e758bd05e9f070c4c",
+      "presentation_hash": "0xf685cb59e4f8675470e46c86496f09ad7fe007342cc8973da75eb063",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "5d3bea00cf2d6a733fd0b80f5fef255ef787d4f1cd80bcbf7ee0651e906d73078e76ea2c1f60f2285b351ef2c28213d22e67ebfa4fd5da99ddf24636a024f500",
+      "presentation_hash": "5d3bea00cf2d6a733fd0b80f5fef255ef787d4f1cd80bcbf7ee0651e906d73078e76ea2c1f60f2285b351ef2c28213d22e67ebfa4fd5da99ddf24636a024f500",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    },
+    {
+      "acquisition_hash": "cd3334d79a34bbf58ebe508020802bcc02cb02b509305350d7d788040b8564c8e27664445082f4656c8aeab36a79040110425b809f7252b7156b7c2f2ae2b286",
+      "presentation_hash": "d6c2483c6f16a5e6f02a202831057af9df80ae8cfb28481b7f222c81160435d29908512ae993eb9dc6edfcaf5c47df0eb6a0fc25e787257933d042c6cd67337a",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "F4B626CD58B561BD01F2DB2849D5DCC3C33765195522DB3063EE780D2B78149F4FF5EA0BF98A8EA68C57C66D0C29026560B4946D01B75E52183D74A8AF3A21D8",
+      "presentation_hash": "4275fb7516cfd524496b6d841d20f24a207012ef7e9b89ab65d026ca5d9d941870296b775dbea02885e397c3a4b8087e9a6e2d1675a7f2e29ec646bdc4da229d",
+      "expect": {
+        "risk": "BYTEN:RL-003",
+        "classification": "chain_of_custody_break"
+      }
+    },
+    {
+      "acquisition_hash": "DE24E41AC3375C851F6816D319EA396598C479D415BB3F1CF41BA2D9F1D40E5D5073CD31D6E8A29460ADCF1233241A3D",
+      "presentation_hash": "ac93eb5b0b2b32a8e4ced05ea690521925bb443eec96d5da5717815e21f034ee",
+      "expect": {
+        "risk": "BYTEN:RL-002",
+        "classification": "algorithm_mismatch"
+      }
+    },
+    {
+      "acquisition_hash": "fb96f46e1a74787f8312dcae3c43193977b760ce",
+      "presentation_hash": "fb96f46e1a74787f8312dcae3c43193977b760ce",
+      "expect": {
+        "risk": "BYTEN:RL-001",
+        "classification": "sameness_confirmed"
+      }
+    }
+  ]
+}

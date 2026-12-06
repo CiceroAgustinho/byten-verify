@@ -1,0 +1,5 @@
+<services>
+  <!-- Baixa o Source0 do spec (release do GitHub). Executar localmente com
+       "osc service manualrun" e enviar o tarball resultante com "osc commit". -->
+  <service name="download_files" mode="manual" />
+</services>

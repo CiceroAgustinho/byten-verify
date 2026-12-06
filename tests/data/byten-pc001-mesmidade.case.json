@@ -1,0 +1,156 @@
+{
+  "@context": {
+    "kb": "https://byten.com.br/kb/",
+    "case-investigation": "https://ontology.caseontology.org/case/investigation/",
+    "uco-action": "https://ontology.unifiedcyberontology.org/uco/action/",
+    "uco-core": "https://ontology.unifiedcyberontology.org/uco/core/",
+    "uco-identity": "https://ontology.unifiedcyberontology.org/uco/identity/",
+    "uco-observable": "https://ontology.unifiedcyberontology.org/uco/observable/",
+    "uco-tool": "https://ontology.unifiedcyberontology.org/uco/tool/",
+    "uco-types": "https://ontology.unifiedcyberontology.org/uco/types/",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@graph": [
+    {
+      "@id": "kb:organization-329e62b0-f0f0-4f44-96d8-d0f314587de4",
+      "@type": "uco-identity:Organization",
+      "uco-core:name": "BYTEN Forensic Intelligence"
+    },
+    {
+      "@id": "kb:tool-dda6943b-8b31-40a8-8475-dd35953f1e0f",
+      "@type": "uco-tool:Tool",
+      "uco-core:name": "BYTEN Verificador de Admissibilidade",
+      "uco-core:description": "Módulo PC-001: verificação de mesmidade por resumo criptográfico, com processamento local no navegador.",
+      "uco-tool:toolType": "Verificação de mesmidade por resumo criptográfico",
+      "uco-tool:version": "1.1.0",
+      "uco-tool:creator": {
+        "@id": "kb:organization-329e62b0-f0f0-4f44-96d8-d0f314587de4"
+      },
+      "uco-tool:references": [
+        {
+          "@type": "xsd:anyURI",
+          "@value": "https://byten.com.br/verificador-admissibilidade?tab=mesmidade"
+        },
+        {
+          "@type": "xsd:anyURI",
+          "@value": "https://byten.com.br/case-uco"
+        }
+      ]
+    },
+    {
+      "@id": "kb:investigative-action-7c2f8a90-3e51-4b6d-a0c4-58e1d2f9b6a3",
+      "@type": "case-investigation:InvestigativeAction",
+      "uco-core:name": "Verificação de mesmidade por resumo criptográfico (BYTEN:PC-001)",
+      "uco-core:description": "Comparação determinística, em tempo constante, entre o resumo criptográfico do estado de aquisição e o do estado de apresentação, executada localmente no navegador. Nenhum arquivo foi transmitido. Regra BYTEN:PC-001@1.1.0; perfil de exportação byten-case-pc001 1.0.0 (CASE 1.5.0).",
+      "uco-action:startTime": {
+        "@type": "xsd:dateTime",
+        "@value": "2026-12-05T13:00:00.000Z"
+      },
+      "uco-action:endTime": {
+        "@type": "xsd:dateTime",
+        "@value": "2026-12-05T13:00:00.004Z"
+      },
+      "uco-action:instrument": [
+        {
+          "@id": "kb:tool-dda6943b-8b31-40a8-8475-dd35953f1e0f"
+        }
+      ],
+      "uco-action:object": [
+        {
+          "@id": "kb:file-4cc898f4-e45b-4e4b-a3d4-31695d1e298e"
+        },
+        {
+          "@id": "kb:file-9f4da178-fac7-4ca7-b8e2-2792b1462a26"
+        }
+      ],
+      "uco-action:result": [
+        {
+          "@id": "kb:annotation-1b0e6c1e-5a43-4d8e-9f3c-2c7a4e0b9d11"
+        }
+      ]
+    },
+    {
+      "@id": "kb:annotation-1b0e6c1e-5a43-4d8e-9f3c-2c7a4e0b9d11",
+      "@type": "uco-core:Annotation",
+      "uco-core:name": "Desfecho BYTEN:RL-001",
+      "uco-core:statement": "BYTEN:RL-001. Mesmidade confirmada: os resumos SHA256 de aquisição e de apresentação são idênticos. Igualdade de hash é condição necessária, não suficiente, da integridade da cadeia de custódia (arts. 158-A a 158-F do CPP; ISO/IEC 27037). Resultado de triagem indiciária, não assinado e não vinculado a versão de regra com hash publicado. Não constitui Pacote Probatório Criptográfico (PPC).",
+      "uco-core:tag": [
+        "BYTEN:RL-001",
+        "BYTEN:PC-001@1.1.0",
+        "sameness_confirmed"
+      ],
+      "uco-core:object": [
+        {
+          "@id": "kb:file-4cc898f4-e45b-4e4b-a3d4-31695d1e298e"
+        },
+        {
+          "@id": "kb:file-9f4da178-fac7-4ca7-b8e2-2792b1462a26"
+        }
+      ]
+    },
+    {
+      "@id": "kb:file-4cc898f4-e45b-4e4b-a3d4-31695d1e298e",
+      "@type": "uco-observable:File",
+      "uco-core:name": "Estado da prova na aquisição",
+      "uco-core:description": "Item examinado no PC-001, estado de aquisição: resumo calculado localmente, no navegador, a partir do arquivo.",
+      "uco-core:tag": [
+        "pc001:aquisicao"
+      ],
+      "uco-core:hasFacet": [
+        {
+          "@id": "kb:file-facet-f712b7a3-ee5f-4994-8322-0509b6a60428",
+          "@type": "uco-observable:FileFacet",
+          "uco-observable:fileName": "exemplo-sintetico.txt",
+          "uco-observable:sizeInBytes": 40
+        },
+        {
+          "@id": "kb:content-data-facet-adca8d88-62d2-47ee-ba09-50e5470579f0",
+          "@type": "uco-observable:ContentDataFacet",
+          "uco-observable:hash": [
+            {
+              "@id": "kb:hash-f075d56f-503f-4612-85ff-a5d8c27f8166",
+              "@type": "uco-types:Hash",
+              "uco-types:hashMethod": "SHA256",
+              "uco-types:hashValue": {
+                "@type": "xsd:hexBinary",
+                "@value": "33176221d87ba01e60bc650f7fb98d048ba925672328c5fdfebb2ec24df9d6eb"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@id": "kb:file-9f4da178-fac7-4ca7-b8e2-2792b1462a26",
+      "@type": "uco-observable:File",
+      "uco-core:name": "Estado da prova na apresentação",
+      "uco-core:description": "Item examinado no PC-001, estado de apresentação: resumo calculado localmente, no navegador, a partir do arquivo.",
+      "uco-core:tag": [
+        "pc001:apresentacao"
+      ],
+      "uco-core:hasFacet": [
+        {
+          "@id": "kb:file-facet-628d0308-a30b-431f-b2e1-a72e09bd2be0",
+          "@type": "uco-observable:FileFacet",
+          "uco-observable:fileName": "exemplo-sintetico.txt",
+          "uco-observable:sizeInBytes": 40
+        },
+        {
+          "@id": "kb:content-data-facet-9aa34772-6bd7-411f-96d4-c9e6f1c2a847",
+          "@type": "uco-observable:ContentDataFacet",
+          "uco-observable:hash": [
+            {
+              "@id": "kb:hash-60b88eb6-0ee5-490e-a9f2-7868fdbc2a8c",
+              "@type": "uco-types:Hash",
+              "uco-types:hashMethod": "SHA256",
+              "uco-types:hashValue": {
+                "@type": "xsd:hexBinary",
+                "@value": "33176221d87ba01e60bc650f7fb98d048ba925672328c5fdfebb2ec24df9d6eb"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+include README.md LICENSE CHANGELOG.md
+graft tests
+prune docs
+prune packaging
+prune tools
+exclude MANUAL.md
+global-exclude __pycache__ *.py[cod]
