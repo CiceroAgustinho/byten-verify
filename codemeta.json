@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/codemeta/3.0",
+  "@type": "SoftwareSourceCode",
+  "@id": "https://doi.org/10.5281/zenodo.24927022",
+  "name": "byten-verify",
+  "description": "Ferramenta de linha de comando em Python (biblioteca padrão, sem dependências externas) para verificação local e determinística de mesmidade de evidência digital por hash criptográfico (BYTEN:PC-001), conformidade cronológica entre registro de arquivo e registro externo de autoridade (BYTEN:TP-001) e dígitos verificadores de boleto e chave de acesso de NF-e. Alinhada aos arts. 158-A a 158-F do CPP, à ISO/IEC 27037 e à ontologia CASE/UCO.",
+  "version": "1.1.1",
+  "datePublished": "2026-12-09",
+  "license": "https://spdx.org/licenses/MIT",
+  "identifier": [
+    "https://doi.org/10.5281/zenodo.24927022"
+  ],
+  "codeRepository": "https://github.com/CiceroAgustinho/byten-verify",
+  "issueTracker": "https://github.com/CiceroAgustinho/byten-verify/issues",
+  "readme": "https://github.com/CiceroAgustinho/byten-verify/blob/main/README.md",
+  "buildInstructions": "https://github.com/CiceroAgustinho/byten-verify/blob/main/MANUAL.md",
+  "url": "https://byten.com.br/case-uco",
+  "downloadUrl": "https://pypi.org/project/byten-verify/",
+  "relatedLink": [
+    "https://byten.com.br",
+    "https://byten.com.br/case-uco",
+    "https://doi.org/10.5281/zenodo.24927023",
+    "https://doi.org/10.5281/zenodo.19978412",
+    "https://github.com/CiceroAgustinho/BYTEN-Forensic-Ontology",
+    "https://www.wikidata.org/wiki/Q140343209",
+    "https://archive.softwareheritage.org/browse/revision/91b27132400f0fe381e21ac9332bfdf2dd0e57f4/"
+  ],
+  "programmingLanguage": {
+    "@type": "ComputerLanguage",
+    "name": "Python",
+    "version": ">=3.10",
+    "url": "https://www.python.org"
+  },
+  "runtimePlatform": "Python 3.10, 3.11, 3.12, 3.13",
+  "operatingSystem": [
+    "Linux",
+    "macOS",
+    "Windows"
+  ],
+  "softwareRequirements": [],
+  "applicationCategory": "Digital forensics",
+  "keywords": [
+    "forense digital",
+    "digital forensics",
+    "cadeia de custódia",
+    "chain of custody",
+    "hash",
+    "SHA-256",
+    "CASE/UCO",
+    "ISO/IEC 27037",
+    "CPP 158-A",
+    "NF-e",
+    "boleto"
+  ],
+  "developmentStatus": "https://www.repostatus.org/#active",
+  "isAccessibleForFree": true,
+  "inLanguage": "pt-BR",
+  "author": [
+    {
+      "@type": "Person",
+      "@id": "https://orcid.org/0009-0001-4917-3442",
+      "givenName": "Cicero",
+      "familyName": "Agustinho",
+      "url": "https://byten.com.br/curriculo/ciceroagustinho",
+      "sameAs": "https://www.wikidata.org/wiki/Q140343267",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "BYTEN Forensic Intelligence",
+        "url": "https://byten.com.br"
+      }
+    }
+  ],
+  "maintainer": [
+    {
+      "@type": "Person",
+      "@id": "https://orcid.org/0009-0001-4917-3442",
+      "givenName": "Cicero",
+      "familyName": "Agustinho"
+    }
+  ],
+  "copyrightHolder": [
+    {
+      "@type": "Organization",
+      "name": "BYTEN Forensic Intelligence",
+      "url": "https://byten.com.br"
+    }
+  ]
+}
