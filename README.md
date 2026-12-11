@@ -24,6 +24,19 @@ Igualdade de resumo é condição necessária, não suficiente, da integridade d
 
 ## Instalação
 
+PyPI (Python 3.10 ou superior):
+
+```
+pip install byten-verify
+```
+
+Plugin para agentes compatíveis com Agent Skills (Claude Code e claude.ai), executando localmente a cópia verificada do `byten-verify 1.1.1` sem acesso à rede:
+
+```
+/plugin marketplace add CiceroAgustinho/byten-forensic-rules
+/plugin install byten-forensic-rules@byten
+```
+
 Arch Linux (AUR):
 
 ```
